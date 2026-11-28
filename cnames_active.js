@@ -1470,6 +1470,7 @@ var cnames_active = {
   "hexoplusplus": "hexoplusplus.github.io/docs",
   "hibiki": "claritymoe.github.io/hibiki",
   "hiddenfrombots": "cname.vercel-dns.com", // noCF
+  "high-lesco-bill": "makover11.github.io/High-LESCO-Bill",
   "highfive": "hosting.gitbook.io", // noCF
   "highway": "dogstudio.github.io/highway",
   "hijiangtao": "hijiangtao.github.io/hijiangtao.js.org",
