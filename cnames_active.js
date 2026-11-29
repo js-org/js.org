@@ -972,6 +972,7 @@ var cnames_active = {
   "dressed": "cname.vercel-dns.com", // noCF
   "dreygur": "dreygur.github.io",
   "drop": "dt-is-not-available.github.io/drop",
+  "dropoutlab": "dropoutlab-dev.github.io/create-dropoutlab",
   "drr": "xyligan-gp.github.io/discord-reactions-roles",
   "dry": "cname.vercel-dns.com", // noCF
   "dthings": "hosting.gitbook.io", // noCF
