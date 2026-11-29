@@ -1624,6 +1624,7 @@ var cnames_active = {
   "islisp": "ta2gch.github.io/islisp.js.org",
   "isolated-function": "kikobeats.github.io/isolated-function",
   "istanbul": "istanbuljs.github.io",
+  "item": "sadeko-sa.github.io/item",
   "itsashis4u": "itsashis4u.github.io", // noCF? (don´t add this in a new PR)
   "itunes-bridge": "angrykiller.github.io/iTunes-bridge",
   "itzik": "itzik.netlify.app",
