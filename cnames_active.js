@@ -619,6 +619,7 @@ var cnames_active = {
   "colorsea": "waterbeside.github.io/colorsea",
   "colortap": "fivefifteen.github.io/colortap",
   "colorwind": "siguici.github.io/colorwind",
+  "combcode": "avishorwork-wq.github.io/combcode",
   "comfortable": "ruben-arushanyan.github.io/comfortable",
   "comixngn": "seun40.github.io/comix-ngn", // noCF? (don´t add this in a new PR)
   "commandcord": "commandcord.github.io",
