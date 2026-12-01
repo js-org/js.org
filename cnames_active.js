@@ -2485,7 +2485,6 @@ var cnames_active = {
   "package-json-info": "cheater900.github.io/package-json-info",
   "packit": "pouya-eghbali.github.io/packit",
   "packy": "t128n.github.io/packy",
-  "pacman": "8tentaculos.github.io/jsPacman",
   "pad": "ebraminio.github.io/pad.js", // noCF? (don´t add this in a new PR)
   "pad-project": "adaltas.github.io/node-pad-docs",
   "padmemesamidala": "padmemesamidala.github.io/PadmemesAmidalaWeb",
