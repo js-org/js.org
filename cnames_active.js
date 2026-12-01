@@ -2949,6 +2949,7 @@ var cnames_active = {
   "rose": "discord-rose.github.io/discord-rose",
   "rosmaro": "lukaszmakuch.github.io/rosmaro",
   "rossini": "stoyan.github.io/rossini",
+  "route-sdk": "rktmatt.github.io/route-sdk",
   "router5": "hosting.gitbook.com",
   "routescape": "axtk.github.io/routescape",
   "routex": "routex.netlify.app",
