@@ -2107,7 +2107,7 @@ var cnames_active = {
   "meth": "meth-meth-method.github.io/meth",
   "metho": "jonrandy.github.io/metho",
   "metools": "yimogit.github.io/metools-plugin",
-  "metinrun": "://vercel-dns-017.com",
+  "metinrun": "10828c33a7c49c90.vercel-dns-017.com", // noCF
   "meyda": "meyda.github.io", // noCF
   "mf": "awto.github.io/mfjs-compiler", // noCF? (don´t add this in a new PR)
   "mhy": "hosting.gitbook.com", // noCF
