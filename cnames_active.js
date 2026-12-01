@@ -1625,6 +1625,7 @@ var cnames_active = {
   "islisp": "ta2gch.github.io/islisp.js.org",
   "isolated-function": "kikobeats.github.io/isolated-function",
   "istanbul": "istanbuljs.github.io",
+  "item": "sadeko-sa.github.io/item",
   "itsashis4u": "itsashis4u.github.io", // noCF? (don´t add this in a new PR)
   "itunes-bridge": "angrykiller.github.io/iTunes-bridge",
   "itzik": "itzik.netlify.app",
@@ -2482,9 +2483,9 @@ var cnames_active = {
   "p3terx": "p3terx.github.io/P3TERX",
   "p7e4": "p7e4.github.io",
   "pa": "johnmwirigimahugu.github.io/pa",
+  "package-json-info": "cheater900.github.io/package-json-info",
   "packit": "pouya-eghbali.github.io/packit",
   "packy": "t128n.github.io/packy",
-  "pacman": "8tentaculos.github.io/jsPacman",
   "pad": "ebraminio.github.io/pad.js", // noCF? (don´t add this in a new PR)
   "pad-project": "adaltas.github.io/node-pad-docs",
   "padmemesamidala": "padmemesamidala.github.io/PadmemesAmidalaWeb",
@@ -2925,6 +2926,7 @@ var cnames_active = {
   "rinzler": "gitsquared.github.io/rinzler",
   "riot": "riot.github.io",
   "riotgear": "riotgear.github.io",
+  "ripples": "qumeqa.github.io/ripples",
   "rishi": "rishiosaur.github.io",
   "risingstars": "cname.vercel-dns.com", // noCF
   "risingstars2016": "michaelrambeau.github.io/risingstars2016",
@@ -2947,6 +2949,7 @@ var cnames_active = {
   "rose": "discord-rose.github.io/discord-rose",
   "rosmaro": "lukaszmakuch.github.io/rosmaro",
   "rossini": "stoyan.github.io/rossini",
+  "route-sdk": "rktmatt.github.io/route-sdk",
   "router5": "hosting.gitbook.com",
   "routescape": "axtk.github.io/routescape",
   "routex": "routex.netlify.app",
@@ -3038,6 +3041,7 @@ var cnames_active = {
   "sdh": "sdh.netlify.app",
   "sdjwt": "openwallet-foundation-labs.github.io/sd-jwt-js",
   "sdk-design": "hueitan.github.io/javascript-sdk-design",
+  "search-visibility": "shaul1991.github.io/search-visibility",
   "searchconfig": "tomchen.github.io/searchconfig",
   "season": "seasonjs.github.io/tools",
   "seatchart": "omarmahili.github.io/seatchart.js",
@@ -3973,6 +3977,7 @@ var cnames_active = {
   "zombie": "assaf.github.io/zombie", // noCF? (don´t add this in a new PR)
   "zoo": "ivankra.github.io/javascript-zoo",
   "zova": "cabloy.github.io/zova",
+  "zulip-sourcey-docs": "pjacksontrades.github.io/zulip-sourcey-docs",
   "zyh": "zyh-chopper.github.io/zyh",
   "zykj": "cname.vercel-dns.com", // noCF
   "zylog": "cname.vercel-dns.com", // noCF
