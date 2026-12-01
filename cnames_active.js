@@ -2482,6 +2482,7 @@ var cnames_active = {
   "p3terx": "p3terx.github.io/P3TERX",
   "p7e4": "p7e4.github.io",
   "pa": "johnmwirigimahugu.github.io/pa",
+  "package-json-info": "cheater900.github.io/package-json-info",
   "packit": "pouya-eghbali.github.io/packit",
   "packy": "t128n.github.io/packy",
   "pacman": "8tentaculos.github.io/jsPacman",
