@@ -1116,8 +1116,8 @@ var cnames_active = {
   "euclid": "anandthakker.github.io/euclid", // noCF? (don´t add this in a new PR)
   "eva": "eva-engine.github.io",
   "eval": "jshawl.github.io/eval", // noCF? (don´t add this in a new PR)
-  "event-storage": "albe.github.io/node-event-storage",
   "evening-bunker": "t3go22.github.io/bunker",
+  "event-storage": "albe.github.io/node-event-storage",
   "everything": "ajays97.github.io/Everything.js",
   "evikit": "evikit.oops.wtf", // noCF
   "evolutionland": "evolutionlandorg.github.io/js-sdk",
