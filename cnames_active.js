@@ -1498,7 +1498,7 @@ var cnames_active = {
   "holo": "holo-js-org.github.io/www",
   "hooked-on-redux": "harryhope.github.io/hooked-on-redux",
   "hooks": "teneplaysofficial.github.io/hooks",
-  "hookstate": "hookstate.netlify.app", // noCF
+  "hookstate": "avkonst.github.io/hookstate",
   "hooloo": "hooloo.github.io", // noCF? (don´t add this in a new PR)
   "hoshii": "reinhello.github.io/hoshii-docs",
   "hoshimi": "cname.vercel-dns.com", // noCF
