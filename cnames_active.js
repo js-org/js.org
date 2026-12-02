@@ -212,6 +212,7 @@ var cnames_active = {
   "anonymizace": "buggy1111.github.io/czech-nlp-toolkit",
   "antalya": "jsantalya.github.io",
   "antdocs": "cname-china.vercel-dns.com", // noCF
+  "antigravity-hub": "horikita-9-suzune-max-ultrafast.github.io/antigravity-hub",
   "antropodigital": "antropodigital.github.io/CirculodeEstudio",
   "antwar": "antwarjs.github.io/antwar",
   "anukul": "anukul.github.io",
