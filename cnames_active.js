@@ -2073,6 +2073,7 @@ var cnames_active = {
   "mdjs": "xtnmoe.github.io/MdJs",
   "mdld": "davay42.github.io/mdld-parse",
   "mdsvr": "satoshiman.github.io/mdsvr",
+  "mdviewer": "deekshabandi.github.io/mdviewer",
   "mdxe": "cname.vercel-dns.com", // noCF
   "mechan": "dusterthefirst.github.io/mechan.js",
   "medan": "medan-js.github.io", // noCF
