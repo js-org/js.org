@@ -615,6 +615,7 @@ var cnames_active = {
   "color": "akash-joshi.github.io/neural-color-picker",
   "coloris": "mdbassit.github.io/Coloris",
   "colorlab": "signalwerk.github.io/colorlab",
+  "colorletters": "color-letters.netlify.app",
   "colors": "xv700.github.io/colors",
   "colorsea": "waterbeside.github.io/colorsea",
   "colortap": "fivefifteen.github.io/colortap",
