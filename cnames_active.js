@@ -3950,6 +3950,7 @@ var cnames_active = {
   "yurd": "thebigbot0000.github.io/yurd.js.org",
   "yuuka": "yuukajs.github.io/docs",
   "yuye": "cyea.github.io",
+  "yuzuha": "horizzon3507.github.io/yuzuha",
   "yvm": "tophat.github.io/yvm",
   "zakat-mal": "codesbykhairannoor.github.io/zakat-mal",
   "zaporizhzhia": "zaporizhzhiajs.github.io",
