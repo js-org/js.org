@@ -147,6 +147,7 @@ var cnames_active = {
   "akar": "mahabubx7.github.io/akar",
   "akase": "cedmax.github.io/akase", // noCF? (don´t add this in a new PR)
   "akash": "hish.github.io/akashjs",
+  "mdakash1s": "mdakash1s.github.io/jpgcompressor",
   "akhyar": "akhyar.pages.dev",
   "aksara": "sajenid.github.io/aksara.js",
   "aksharamukha": "paramsiddharth.github.io/aksharamukha.js",
