@@ -147,7 +147,6 @@ var cnames_active = {
   "akar": "mahabubx7.github.io/akar",
   "akase": "cedmax.github.io/akase", // noCF? (don´t add this in a new PR)
   "akash": "hish.github.io/akashjs",
-  "mdakash1s": "mdakash1s.github.io/jpgcompressor",
   "akhyar": "akhyar.pages.dev",
   "aksara": "sajenid.github.io/aksara.js",
   "aksharamukha": "paramsiddharth.github.io/aksharamukha.js",
@@ -2069,6 +2068,7 @@ var cnames_active = {
   "md": "cname-china.vercel-dns.com", // noCF
   "md2docx": "cname.vercel-dns.com", // noCF
   "md5": "cname-china.vercel-dns.com", // noCF
+  "mdakash1s": "mdakash1s.github.io/jpgcompressor",
   "mdbf-css": "more-beautiful-div-framework.github.io",
   "mdcdev": "galleniz.github.io/mdcdev.js",
   "mdjs": "xtnmoe.github.io/MdJs",
