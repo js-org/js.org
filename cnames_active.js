@@ -3018,6 +3018,7 @@ var cnames_active = {
   "sc136": "sc136.github.io/sc-136",
   "scadies": "kysolva.github.io/scadies", // noCF
   "scafix": "cname.vercel-dns.com", // noCF
+  "scaffold": "shaonkabir8.github.io/scaffold-automation",
   "scancell": "russellsteadman.github.io/scancell",
   "scene": "daybrush.github.io/scenejs-page",
   "schema": "hosting.gitbook.com",
