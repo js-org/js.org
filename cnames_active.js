@@ -1372,6 +1372,7 @@ var cnames_active = {
   "gr": "cname.vercel-dns.com", // noCF
   "grab": "cname.vercel-dns.com", // noCF
   "gracile": "gracile.netlify.app",
+  "graf": "grafjs.github.io",
   "graffle": "jasonkuhrt.github.io/graphql-request",
   "gram": "gram-js.github.io/docs",
   "grambulate": "kapios010.github.io/grambulate.js",
