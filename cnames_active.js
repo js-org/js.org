@@ -1267,6 +1267,7 @@ var cnames_active = {
   "frost": "cesiumlabs.github.io/frost",
   "frui": "ossphilippines.github.io/frui",
   "frzr": "pakastin.github.io/frzr",
+  "fse": "faresyq.github.io",
   "fs-nextra": "bdistin.github.io/fs-nextra",
   "fucao": "fusuhub.github.io",
   "fuck": "gerd2002.github.io/fuck.js",
