@@ -1364,6 +1364,7 @@ var cnames_active = {
   "gondel": "namics.github.io/gondel",
   "goober": "cristianbote.github.io/goober",
   "good": "amirhossein693.github.io/good",
+  "goodlearn": "alissonbarboza57.github.io/goodlearn",
   "goodshare": "koddr.github.io/goodshare.js",
   "gosling": "gosling-lang.github.io/gosling.js",
   "gost-cli": "minecraftpublisher.github.io/gost-cli",
