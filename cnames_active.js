@@ -3616,6 +3616,7 @@ var cnames_active = {
   "ultrax": "karimx32.github.io/UltraX-Package",
   "umair": "mumairofficial.github.io",
   "umentor": "umentor.github.io/umentor",
+  "uml": "umljs.github.io",
   "umm": "umm233.github.io",
   "unbranded": "unbranded-bot.github.io/website",
   "underbase": "sundowndev.github.io/underbase",
