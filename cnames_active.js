@@ -2111,7 +2111,7 @@ var cnames_active = {
   "metascraper": "microlinkhq.github.io/metascraper",
   "meth": "meth-meth-method.github.io/meth",
   "metho": "jonrandy.github.io/metho",
-  "metinrun": "10828c33a7c49c90.vercel-dns-017.com", // noCF
+  "metinrun": "cname.vercel-dns.com", // noCF
   "metools": "yimogit.github.io/metools-plugin",
   "meyda": "meyda.github.io", // noCF
   "mf": "awto.github.io/mfjs-compiler", // noCF? (don´t add this in a new PR)
