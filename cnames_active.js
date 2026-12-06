@@ -615,6 +615,7 @@ var cnames_active = {
   "color": "akash-joshi.github.io/neural-color-picker",
   "coloris": "mdbassit.github.io/Coloris",
   "colorlab": "signalwerk.github.io/colorlab",
+  "colorletters": "color-letters.netlify.app",
   "colors": "xv700.github.io/colors",
   "colorsea": "waterbeside.github.io/colorsea",
   "colortap": "fivefifteen.github.io/colortap",
@@ -1016,6 +1017,7 @@ var cnames_active = {
   "ebay-wrapper": "tradebuddyhq.github.io/ebay-wrapper.js.org",
   "ebnsina": "ebnsina.github.io/js.ebnsina.me",
   "echo": "licshee.github.io/echo.js",
+  "echolink": "codesuthar.github.io/EchoLink",
   "eco": "quick-eco.netlify.app",
   "ecstar": "ecstar-js.github.io/Ecstar",
   "ed2k": "sunnyli.github.io/ed2k.js",
@@ -1370,6 +1372,7 @@ var cnames_active = {
   "gr": "cname.vercel-dns.com", // noCF
   "grab": "cname.vercel-dns.com", // noCF
   "gracile": "gracile.netlify.app",
+  "graf": "grafjs.github.io",
   "graffle": "jasonkuhrt.github.io/graphql-request",
   "gram": "gram-js.github.io/docs",
   "grambulate": "kapios010.github.io/grambulate.js",
@@ -1495,9 +1498,10 @@ var cnames_active = {
   "hois": "hoisw.github.io",
   "holidaycss": "evgenyorekhov.github.io/holiday.css",
   "holo": "holo-js-org.github.io/www",
+  "holt": "botiverse-play.github.io/holt",
   "hooked-on-redux": "harryhope.github.io/hooked-on-redux",
   "hooks": "teneplaysofficial.github.io/hooks",
-  "hookstate": "hookstate.netlify.app", // noCF
+  "hookstate": "avkonst.github.io/hookstate",
   "hooloo": "hooloo.github.io", // noCF? (don´t add this in a new PR)
   "hoshii": "reinhello.github.io/hoshii-docs",
   "hoshimi": "cname.vercel-dns.com", // noCF
@@ -2218,6 +2222,7 @@ var cnames_active = {
   "morse": "the-silver-project.github.io/morse",
   "mosaic": "tilework.github.io/mosaic.js.org",
   "mostage": "mirmousaviii.github.io/mostage",
+  "mother-mask": "dan2dev.github.io/mother-mask",
   "motion-live": "cname.vercel-dns.com", // noCF
   "mp3tag": "eidoriantan.github.io/mp3tag.js",
   "mpe": "weareroli.github.io/mpejs", // noCF? (don´t add this in a new PR)
@@ -3014,6 +3019,7 @@ var cnames_active = {
   "sb": "santiaguf.github.io",
   "sc136": "sc136.github.io/sc-136",
   "scadies": "kysolva.github.io/scadies", // noCF
+  "scaffold-automation": "shaonkabir8.github.io/scaffold-automation",
   "scafix": "cname.vercel-dns.com", // noCF
   "scancell": "russellsteadman.github.io/scancell",
   "scene": "daybrush.github.io/scenejs-page",
@@ -3030,6 +3036,7 @@ var cnames_active = {
   "screentocodesandbox": "ckgrafico.github.io/ScreenshotToCodeSandbox",
   "scribble": "arkaneelroy.github.io/ScribbleJS",
   "scriptex": "scriptex.github.io",
+  "scrollbar": "scrollbarandres.netlify.app",
   "scroller-motion": "scroller-motion.netlify.app",
   "scrollery": "scrollery.netlify.app",
   "scrollmirror": "scrollmirror.netlify.app",
@@ -3948,6 +3955,7 @@ var cnames_active = {
   "yurd": "thebigbot0000.github.io/yurd.js.org",
   "yuuka": "yuukajs.github.io/docs",
   "yuye": "cyea.github.io",
+  "yuzuha": "horizzon3507.github.io/yuzuha",
   "yvm": "tophat.github.io/yvm",
   "zakat-mal": "codesbykhairannoor.github.io/zakat-mal",
   "zaporizhzhia": "zaporizhzhiajs.github.io",
