@@ -116,7 +116,7 @@ var cnames_active = {
   "afilters": "dmytrohoi.github.io/afilters.js",
   "afterwind": "eedrxs.github.io/afterwind",
   "agahi": "teneplaysofficial.github.io/agahi",
-  "agenda-tech-brasil-site": "abacatinhos.github.io/agenda-tech-brasil-site",
+  "agenda-tech-brasil-site": "cname.vercel-dns.com", // noCF
   "agentify": "agentify-js-org.github.io/pages",
   "agentnpm": "meetping.github.io/agentnpm",
   "agentx": "sohailkhan0525.github.io/agentx-docs",
