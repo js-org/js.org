@@ -1396,6 +1396,7 @@ var cnames_active = {
   "grtblog": "grtsinry43.github.io/grtblog",
   "grub": "grubburg.github.io/blog",
   "grumpy": "aidenybai.github.io/grumpy",
+  "gta6": "kvmb0.github.io/gta6.js"
   "gterminal": "gterminal-project.github.io",
   "gtfs": "gtfs-js.github.io/gtfs.js.org",
   "gtk": "hwittenborn.github.io/gtk-js",
