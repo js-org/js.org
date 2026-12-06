@@ -1937,6 +1937,7 @@ var cnames_active = {
   "lizzy": "stoyan.github.io/Lizzy.js",
   "llama-ui": "promptpasture.github.io/llama.ui",
   "lmadactyl": "hosting.gitbook.io", // noCF
+  "lmstudio": "oueddev.github.io",
   "localize": "localize.github.io",
   "localsync": "noderaider.github.io/localsync", // noCF? (don´t add this in a new PR)
   "locio": "cname.vercel-dns.com", // noCF
