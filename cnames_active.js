@@ -1152,6 +1152,7 @@ var cnames_active = {
   "fairy": "fairymeee.github.io",
   "fakeyouapi": "ftk789.github.io/FakeYouAPI.js",
   "fakeyouts": "jack3898.github.io/fakeyou.ts",
+  "falcon-perp": "cname.vercel-dns.com", // noCF
   "fallr": "faisalman.github.io/fallr-js",
   "fanbook-api-sdk": "fanbook-api-node-sdk.netlify.app",
   "fanbook-mp-sdk": "fanbook-mp-sdk.netlify.app",
