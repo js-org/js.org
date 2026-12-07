@@ -1940,6 +1940,7 @@ var cnames_active = {
   "localize": "localize.github.io",
   "localsync": "noderaider.github.io/localsync", // noCF? (don´t add this in a new PR)
   "locio": "cname.vercel-dns.com", // noCF
+  "locket": "hmk8386.github.io",
   "loginlock-portfolio": "chucky22mendoza.github.io/loginlock",
   "logo": "js-org.github.io/logo",
   "loh": "codingstudios.github.io/loh",
