@@ -3330,6 +3330,7 @@ var cnames_active = {
   "strafe": "cname.vercel-dns.com", // noCF
   "stratic": "straticjs.github.io",
   "stream-regex": "getjerry.github.io/stream-regex",
+  "streambim-widgets": "bimviktor.github.io/streambim-widget-hub",
   "stress": "julindra.github.io/stress.js",
   "structure": "hosting.gitbook.io", // noCF
   "strudel": "strudeljs.netlify.app",
