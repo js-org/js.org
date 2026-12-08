@@ -3420,6 +3420,7 @@ var cnames_active = {
   "tanok": "brabadu.github.io/tanok",
   "tao": "zzyzxlab.github.io/tao.js",
   "tapi": "sinisimattia.github.io/tapi",
+  "ta2iw": "yalovabozkurt-del.github.io/ta2iw-rweb",
   "tara": "shakyatara.github.io",
   "tarant": "tarantx.github.io",
   "tarikh": "cname.vercel-dns.com", // noCF
