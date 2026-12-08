@@ -1949,6 +1949,7 @@ var cnames_active = {
   "loli": "tkzcm.github.io/loli",
   "lombok": "lombokjs.github.io",
   "london": "londonjs.github.io",
+  "lonelyexe": "lonely-labs.github.io/LONELY.exe",
   "longlast": "benchristel.github.io/longlast",
   "loog": "israelroldan.github.io/loog",
   "lookup": "lookup-js-org.pages.dev",
