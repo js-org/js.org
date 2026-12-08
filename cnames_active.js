@@ -1940,6 +1940,7 @@ var cnames_active = {
   "localize": "localize.github.io",
   "localsync": "noderaider.github.io/localsync", // noCF? (don´t add this in a new PR)
   "locio": "cname.vercel-dns.com", // noCF
+  "locket": "hmk8386.github.io/locket.js",
   "loginlock-portfolio": "chucky22mendoza.github.io/loginlock",
   "logo": "js-org.github.io/logo",
   "loh": "codingstudios.github.io/loh",
@@ -2237,6 +2238,7 @@ var cnames_active = {
   "mtproto-core": "alik0211.github.io/mtproto-core-website",
   "mubaidr": "mubaidr.github.io",
   "muc": "jsmuc.github.io",
+  "mugitu": "mugitu.netlify.app",
   "muiplayer": "muiplayer.github.io",
   "mujin": "mujin669.github.io",
   "multiple": "nexts.github.io/Multiple.js",
