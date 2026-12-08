@@ -1940,6 +1940,7 @@ var cnames_active = {
   "localize": "localize.github.io",
   "localsync": "noderaider.github.io/localsync", // noCF? (don´t add this in a new PR)
   "locio": "cname.vercel-dns.com", // noCF
+  "locket": "hmk8386.github.io/locket.js",
   "loginlock-portfolio": "chucky22mendoza.github.io/loginlock",
   "logo": "js-org.github.io/logo",
   "loh": "codingstudios.github.io/loh",
@@ -2369,6 +2370,7 @@ var cnames_active = {
   "nomini": "nonnorm.github.io/nomini",
   "noo": "uyouthe.github.io/noo",
   "noobscroll": "arguiot.github.io/NoobScroll",
+  "nookdb": "nookdb.pages.dev",
   "nord": "anandchowdhary.github.io/nord.js",
   "nortejs": "nortejs.github.io/nortejs",
   "noshift": "otnc.github.io/NoShift.js",
