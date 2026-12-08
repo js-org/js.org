@@ -3986,7 +3986,7 @@ var cnames_active = {
   "zoo": "ivankra.github.io/javascript-zoo",
   "zova": "cabloy.github.io/zova",
   "zulip-sourcey-docs": "pjacksontrades.github.io/zulip-sourcey-docs",
-  "zuno": "manu2030suarez-hub.github.io/zuno",
+  "zuno": "manu2030suarez-hub.github.io/zuno-js-org",
   "zyh": "zyh-chopper.github.io/zyh",
   "zykj": "cname.vercel-dns.com", // noCF
   "zylog": "cname.vercel-dns.com", // noCF
