@@ -2462,6 +2462,7 @@ var cnames_active = {
   "openrecord": "philwaldmann.github.io/openrecord",
   "opentrivia-guide": "turtlepaw.github.io/trivia-docs",
   "opentype": "nodebox.github.io/opentype.js",
+  "opentype-bis": "opentype-bis.github.io/opentype-bis.js",
   "opk": "cname.vercel-dns.com", // noCF
   "opmongo": "sanikava.github.io/OpMongo",
   "optimizeglb": "cname.vercel-dns.com", // noCF
