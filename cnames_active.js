@@ -3402,6 +3402,7 @@ var cnames_active = {
   "sys1grep": "uehaj.github.io/sys1grep",
   "system-monitoring": "miladezzat.github.io/system-monitoring",
   "t": "l-js.mydevapp.tfuture.eu.org", // noCF
+  "ta2iw": "yalovabozkurt-del.github.io/ta2iw-rweb",
   "tab": "gdmcc.github.io/tab",
   "tabs": "mehrizi.github.io/tabs",
   "tagscript": "cname.vercel-dns.com", // noCF
@@ -3420,7 +3421,6 @@ var cnames_active = {
   "tanok": "brabadu.github.io/tanok",
   "tao": "zzyzxlab.github.io/tao.js",
   "tapi": "sinisimattia.github.io/tapi",
-  "ta2iw": "yalovabozkurt-del.github.io/ta2iw-rweb",
   "tara": "shakyatara.github.io",
   "tarant": "tarantx.github.io",
   "tarikh": "cname.vercel-dns.com", // noCF
