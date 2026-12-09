@@ -2072,6 +2072,7 @@ var cnames_active = {
   "mcul": "russellsteadman.github.io/mcul",
   "md": "cname-china.vercel-dns.com", // noCF
   "md2docx": "cname.vercel-dns.com", // noCF
+  "md2pdf": "md2pdf.github.io/md2pdf",
   "md5": "cname-china.vercel-dns.com", // noCF
   "mdbf-css": "more-beautiful-div-framework.github.io",
   "mdcdev": "galleniz.github.io/mdcdev.js",
