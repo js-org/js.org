@@ -3215,6 +3215,7 @@ var cnames_active = {
   "solu": "soiu.github.io/solu",
   "somerandomcat": "hosting.gitbook.io", // noCF
   "sonicware": "easyontop.github.io/Sonicware.js",
+  "sonicwave": "cname.vercel-dns.com", // noCF
   "soniq": "fullstack-build.github.io/soniq",
   "sonnet": "sonnetjs.github.io",
   "sonny": "sonnylazuardi.github.io", // noCF? (don´t add this in a new PR)
