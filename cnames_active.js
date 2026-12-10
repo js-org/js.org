@@ -3756,6 +3756,7 @@ var cnames_active = {
   "vitestory": "melishev.github.io/vitestory",
   "vitiate": "mjkoo.github.io/vitiate",
   "vk-x": "vk-x.github.io",
+  "vkap": "iageyebannij-ops.github.io/vkap",
   "vlite": "vlitejs.github.io",
   "vlr": "vlrjs.github.io/website",
   "vncz": "xvincentx.github.io/vncz",
