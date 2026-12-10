@@ -3250,6 +3250,7 @@ var cnames_active = {
   "split-ease": "split-ease.netlify.app", // noCF
   "splitscript": "03870fca2b-hosting.gitbook.io", // noCF
   "splitting": "shshaw.github.io/Splitting",
+  "sportbot-ai": "https://vercel-dns.com",
   "spotify": "backtrackapp.github.io/spotify.js",
   "spotify-api": "spotifyapidocs.netlify.app",
   "spotistats": "spotistats-app.netlify.app",
