@@ -1953,6 +1953,7 @@ var cnames_active = {
   "loog": "israelroldan.github.io/loog",
   "lookup": "lookup-js-org.pages.dev",
   "loopy": "kmjnnhyk.github.io/loopy",
+  "losevkeir": "doedoedoe1.github.io/losevkeir",
   "lostyle": "rtsao.github.io/lostyle",
   "lottie": "sanyok12345.github.io/lottie.js",
   "lottiefy": "pd4d10.github.io/lottiefy",
