@@ -390,7 +390,7 @@ var cnames_active = {
   "biu": "aprilorange.github.io/biu", // noCF? (don´t add this in a new PR)
   "bkk": "rayriffy.github.io/bkk",
   "blackbird": "blackbird-js.github.io/website",
-  "blackline": "blacklin3.netlify.app"
+  "blackline": "blacklin3.netlify.app",
   "blazeb2": "blazeb2.github.io",
   "blazing-cms": "blazing-cms.github.io",
   "blego": "mattstypa.github.io/blego.js.org",
