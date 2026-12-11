@@ -412,6 +412,7 @@ var cnames_active = {
   "boger": "boger.netlify.app",
   "boilerplates": "ckgrafico.github.io/frontend-boilerplates",
   "bolao": "ziyou3012.github.io",
+  "blackline": "blacklin3.netlify.app"
   "boldom": "marcisbee.github.io/boldom",
   "bombsweeper": "pakastin.github.io/bombsweeper",
   "bonzibuddy": "fardindadev.github.io/bonzibuddy",
