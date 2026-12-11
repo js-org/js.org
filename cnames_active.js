@@ -3182,6 +3182,7 @@ var cnames_active = {
   "slides": "deadcoder0904.github.io/slides-official-website",
   "slidey": "thegreatrazz.github.io/slidey",
   "slim": "eavichay.github.io/slim.js",
+  "slime-mcq": "princesrivastav546-cell.github.io/slime-mcq",
   "slinky": "alizahid.github.io/slinky",
   "slyde": "tygo-van-den-hurk.github.io/Slyde",
   "smartbanner-tsx": "madiyar.github.io/smartbanner-tsx",
