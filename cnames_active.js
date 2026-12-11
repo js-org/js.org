@@ -760,6 +760,7 @@ var cnames_active = {
   "daniel": "dans24.github.io",
   "danmaku": "weizhenye.github.io/Danmaku",
   "danmol": "dan12mol.github.io", // noCF? (don´t add this in a new PR)
+  "danny": "d4nguerrero.github.io/danny",
   "dap": "jooher.github.io/dap",
   "dapit": "dafitrah.github.io",
   "darkroom": "ajzat34.github.io/darkroom",
