@@ -830,6 +830,7 @@ var cnames_active = {
   "devfolio": "anilseervi.github.io/DevFolio",
   "device": "vpodk.github.io/device",
   "devlunch": "superzackx.github.io/DevLunch",
+  "devpulse": "cname.vercel-dns.com", // noCF
   "devsession": "lukasbach.github.io/devsession",
   "df-script": "cname.vercel-dns.com", // noCF
   "dgelong": "alexeyraspopov.github.io/dgelong", // noCF? (don´t add this in a new PR)
