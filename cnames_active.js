@@ -1917,7 +1917,7 @@ var cnames_active = {
   "lister": "jpbulman.github.io/lister",
   "listore": "yieldray.github.io/listore",
   "lite-web-server": "chasyumen.github.io/lite-web-server",
-  "litebox": "vercel.cdn.yt-blog.top", // noCF
+  "litebox": "vercel.cdn.fgx0.cn", // noCF
   "litecanvas": "litecanvas.github.io",
   "litedom": "mardix.github.io/litedom", // noCF
   "lithium": "ranjithrd.github.io/lithium",
@@ -2143,7 +2143,7 @@ var cnames_active = {
   "minich": "anventech.github.io/minich-docs",
   "minidrone": "mechazawa.github.io/minidrone-js",
   "minify": "minify-js.github.io",
-  "minigfm": "vercel.cdn.yt-blog.top", // noCF
+  "minigfm": "vercel.cdn.fgx0.cn", // noCF
   "minimizedb": "acarrr.github.io/minimizedb",
   "mininote": "htdt.github.io/mininote",
   "minirouter": "milio48.github.io/minirouter.js",
