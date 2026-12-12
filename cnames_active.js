@@ -3947,6 +3947,7 @@ var cnames_active = {
   "yh": "hksat.github.io",
   "yiff": "codepupper.github.io/yiff",
   "ymlair": "ymlair.github.io/TimestampHumanDemo",
+    "yoio": "bitchballout.github.io/yoio",
   "yolog": "jitesoft.github.io/yolog",
   "youtim": "mortonfox.github.io/YouTim", // noCF? (don´t add this in a new PR)
   "youtube-box": "lucasmonteverde.github.io/youtube-box", // noCF? (don´t add this in a new PR)
