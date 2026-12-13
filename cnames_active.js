@@ -469,6 +469,7 @@ var cnames_active = {
   "buymeacoffee": "warengonzaga.github.io/buymeacoffee.js",
   "bwb": "shbwb.github.io/bwb",
   "bwb-docs": "shbwb.github.io/bwb-docs",
+  "byaktastudio": "bonarwahyu-netizen.github.io",
   "byakugan": "rockmanvnx6.github.io/byakugan-js",
   "bynote": "bynotes.github.io",
   "byteforge": "piscilus.github.io/byteforge",
