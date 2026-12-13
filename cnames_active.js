@@ -449,6 +449,7 @@ var cnames_active = {
   "brotat": "mariobob.github.io/brotat-website",
   "browser-ocr": "oshekharo.github.io/Browser-OCR",
   "browserless": "microlinkhq.github.io/browserless",
+  "browserslist-useragent-regexp": "browserslist.github.io/browserslist-useragent-regexp",
   "brum": "romantic-noyce-67d6ee.netlify.app",
   "bs": "cname.vercel-dns.com", // noCF
   "bt": "mldonkey.github.io/bt",
