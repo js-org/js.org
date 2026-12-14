@@ -3408,7 +3408,8 @@ var cnames_active = {
   "syr": "dmikey.github.io/syr",
   "sys1grep": "uehaj.github.io/sys1grep",
   "system-monitoring": "miladezzat.github.io/system-monitoring",
-  "t": "l-js.mydevapp.tfuture.eu.org", // noCF
+  "t": "l-js.mydevapp.tfuture.eu.org",
+  "tanziruu": "tanziruu.pages.dev",// noCF
   "tab": "gdmcc.github.io/tab",
   "tabs": "mehrizi.github.io/tabs",
   "tagscript": "cname.vercel-dns.com", // noCF
