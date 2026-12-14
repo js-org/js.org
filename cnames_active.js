@@ -170,7 +170,6 @@ var cnames_active = {
   "alipay": "thenorthmemory.github.io/alipay.js.org",
   "all": "learnsomuch.github.io/all.js", // noCF? (don´t add this in a new PR)
   "all-contributors": "all-contributors-js-org.netlify.app",
-  "almeida": "almeidx.github.io",
   "almin": "almin.github.io",
   "alova": "alovajs.github.io",
   "alpha-coders": "biologyscience.github.io/alpha-coders",
