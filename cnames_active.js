@@ -170,7 +170,6 @@ var cnames_active = {
   "alipay": "thenorthmemory.github.io/alipay.js.org",
   "all": "learnsomuch.github.io/all.js", // noCF? (don´t add this in a new PR)
   "all-contributors": "all-contributors-js-org.netlify.app",
-  "almeida": "almeidx.github.io",
   "almin": "almin.github.io",
   "alova": "alovajs.github.io",
   "alpha-coders": "biologyscience.github.io/alpha-coders",
@@ -590,6 +589,7 @@ var cnames_active = {
   "clusterize": "nexts.github.io/Clusterize.js",
   "cmbhackjs2013": "cmbjs.github.io/cmbHackjs2013",
   "cml": "didi.github.io/chameleon",
+  "cms": "rasshofer.github.io/cms",
   "cn.history": "doodlewind.github.io/jshistory-cn", // noCF
   "cn.iflow": "unadlib.github.io/iflow-docs-cn", // noCF
   "cn.mobx": "sangka.github.io/mobx-docs-cn", // noCF
