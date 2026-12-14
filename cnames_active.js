@@ -322,6 +322,7 @@ var cnames_active = {
   "badrudeen": "badrudeen.github.io", // noCF? (don´t add this in a new PR)
   "bahrain": "bahrain-js.github.io/bahrain.js",
   "bakhtiyar": "bakszero.github.io",
+  "bako7lib": "bako7lib.github.io/profile",
   "bali": "balijs.github.io",
   "balm": "balmjs.github.io/balm.js.org",
   "banana": "smammadov409-gif.github.io/banana",
