@@ -3576,6 +3576,7 @@ var cnames_active = {
   "ttgprotect": "ttgprotect.github.io",
   "tu-scraper": "cname.vercel-dns.com", // noCF
   "tui-nuxt": "hosting.gitbook.com", // noCF
+  "tuki": "tukijs.github.io/tuki",
   "tulsa": "thatguysam.github.io/tulsa.js",
   "turbine": "tschoffelen.github.io/turbine",
   "turbo": "turbo.github.io",
