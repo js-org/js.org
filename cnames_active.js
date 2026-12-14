@@ -2976,6 +2976,7 @@ var cnames_active = {
   "ru.single-spa": "single-spa.github.io/ru.single-spa.js.org", // noCF
   "rub": "rubo-21.github.io",
   "rubidium": "love-kogasa.github.io/Rubidium-NodeLoader",
+  "rublender": "syh4x0rx.github.io/rublender",
   "ruhuman": "ruhuman.github.io", // noCF? (don´t add this in a new PR)
   "runcode": "code-hemu.github.io/runcodejs",
   "runtimex": "minecraftpublisher.github.io/RuntimeX",
