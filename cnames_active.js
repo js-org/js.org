@@ -589,6 +589,7 @@ var cnames_active = {
   "clusterize": "nexts.github.io/Clusterize.js",
   "cmbhackjs2013": "cmbjs.github.io/cmbHackjs2013",
   "cml": "didi.github.io/chameleon",
+  "cms": "rasshofer.github.io/cms",
   "cn.history": "doodlewind.github.io/jshistory-cn", // noCF
   "cn.iflow": "unadlib.github.io/iflow-docs-cn", // noCF
   "cn.mobx": "sangka.github.io/mobx-docs-cn", // noCF
