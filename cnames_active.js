@@ -1720,6 +1720,7 @@ var cnames_active = {
   "jsp": "hiren2001.github.io/jsp",
   "jsplayground": "javascript-playground-app.netlify.app",
   "jspt": "levkris.github.io/jspt",
+  "jsql-neo": "jsql-neo.github.io/web",
   "jssc": "justdevw.github.io/JSSC", // noCF
   "jstyle": "lxhom.github.io/jstyle", // noCF
   "jsu": "jsutils.pages.dev",
