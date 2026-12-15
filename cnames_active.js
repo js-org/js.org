@@ -218,6 +218,7 @@ var cnames_active = {
   "aoi": "aoijs.github.io/website",
   "aom": "aom-js.github.io/docs",
   "aomex": "aomex.github.io",
+  "api-debugger": "farahmandm.github.io/api-debugger",
   "api.just": "js-just.github.io/raw-api", // noCF
   "apicluster": "ramsunvtech.github.io/apicluster", // noCF? (don´t add this in a new PR)
   "apilyertia": "apilyertia.github.io",
