@@ -3056,6 +3056,7 @@ var cnames_active = {
   "sdh": "sdh.netlify.app",
   "sdjwt": "openwallet-foundation-labs.github.io/sd-jwt-js",
   "sdk-design": "hueitan.github.io/javascript-sdk-design",
+  "sealedpay": "simplemon-41.github.io/sealedpay",
   "search-visibility": "shaul1991.github.io/search-visibility",
   "searchconfig": "tomchen.github.io/searchconfig",
   "season": "seasonjs.github.io/tools",
