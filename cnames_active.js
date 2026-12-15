@@ -3896,6 +3896,7 @@ var cnames_active = {
   "wordywordy": "sverweij.github.io/wordywordy",
   "workbee": "workbee.pages.dev",
   "workers": "worker-tools.github.io/workers.js.org",
+  "workspace": "workspace-js.github.io",
   "worksnake": "worksnake.github.io",
   "worma": "alovajs.github.io/devtools",
   "wp-react": "farahmandm.github.io/wp-react",
