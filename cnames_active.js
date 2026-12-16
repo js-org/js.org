@@ -3641,6 +3641,7 @@ var cnames_active = {
   "unicornly": "unicornly.github.io/unicornly",
   "unique-session": "molaga.github.io/unique-session",
   "unit": "cname.vercel-dns.com", // noCF
+  "unitype": "unitypeoff.github.io",
   "universal-api": "raxjs.github.io/universal-api",
   "unle": "lochyj.github.io/unle",
   "uno": "theatom06.github.io/uno.js",
