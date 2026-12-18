@@ -9,6 +9,7 @@
  **** README
  * ***********
  *
+ "ygdsh": "hvjkhwjbsib.github.io",
  * KEY:         The subdomain you request (e.g.: "foo" would give the custom domain "foo.js.org").
  *
  * VALUE:       The regular domain provided by GitHub (e.g.: "foo.github.io" for a User-/Organization Page
