@@ -9,7 +9,6 @@
  **** README
  * ***********
  *
- "ygdsh": "hvjkhwjbsib.github.io",
  * KEY:         The subdomain you request (e.g.: "foo" would give the custom domain "foo.js.org").
  *
  * VALUE:       The regular domain provided by GitHub (e.g.: "foo.github.io" for a User-/Organization Page
@@ -3950,6 +3949,7 @@ var cnames_active = {
   "yatta": "cname.vercel-dns.com", // noCF
   "yay-machine": "maurice.github.io/yay-machine",
   "ydb": "ydb-platform.github.io/ydb-js-sdk",
+  "ygdsh": "hvjkhwjbsib.github.io",
   "yennj12": "yennanliu.github.io",
   "yh": "hksat.github.io",
   "yiff": "codepupper.github.io/yiff",
