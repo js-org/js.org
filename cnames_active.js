@@ -1404,6 +1404,7 @@ var cnames_active = {
   "gtk": "hwittenborn.github.io/gtk-js",
   "guard-sdk": "apvarun.github.io/guard-sdk",
   "guchho": "guchho.github.io/guchho.js.org",
+"gufo": "gufo-rally.github.io",
   "guida": "cname.vercel-dns.com", // noCF
   "guide.guildedbot": "cname.vercel-dns.com", // noCF
   "guild": "guild-js.github.io/guild.js",
