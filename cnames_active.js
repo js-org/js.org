@@ -3643,6 +3643,7 @@ var cnames_active = {
   "unique-session": "molaga.github.io/unique-session",
   "unirate": "unirate-api.github.io/unirate",
   "unit": "cname.vercel-dns.com", // noCF
+  "unitype": "unitypeoff.github.io/type",
   "universal-api": "raxjs.github.io/universal-api",
   "unle": "lochyj.github.io/unle",
   "uno": "theatom06.github.io/uno.js",
