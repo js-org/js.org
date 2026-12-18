@@ -3949,8 +3949,8 @@ var cnames_active = {
   "yatta": "cname.vercel-dns.com", // noCF
   "yay-machine": "maurice.github.io/yay-machine",
   "ydb": "ydb-platform.github.io/ydb-js-sdk",
-  "ygdsh": "hvjkhwjbsib.github.io",
   "yennj12": "yennanliu.github.io",
+  "ygdsh": "hvjkhwjbsib.github.io",
   "yh": "hksat.github.io",
   "yiff": "codepupper.github.io/yiff",
   "ymlair": "ymlair.github.io/TimestampHumanDemo",
