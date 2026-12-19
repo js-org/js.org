@@ -590,6 +590,7 @@ var cnames_active = {
   "cluster-eventdispatcher": "chickendevlab.github.io/cluster-eventdispatcher",
   "clusterize": "nexts.github.io/Clusterize.js",
   "cmbhackjs2013": "cmbjs.github.io/cmbHackjs2013",
+  "cmd-trainer": "mingming17265210322.github.io/cmd-trainer",
   "cml": "didi.github.io/chameleon",
   "cms": "rasshofer.github.io/cms",
   "cn.history": "doodlewind.github.io/jshistory-cn", // noCF
