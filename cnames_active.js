@@ -1255,6 +1255,7 @@ var cnames_active = {
   "fr.single-spa": "single-spa.github.io/fr.single-spa.js.org", // noCF
   "fragment": "fragmentjs.webnova.it",
   "frame-depth": "nwong212.github.io/frame-wizard",
+  "frame-portal": "gaminghackintosh.github.io/frame-portal",
   "framelet": "potatoland4492.github.io/Framelet",
   "framework": "frameworkjavascript.github.io",
   "frameworkless": "mtimofiiv.github.io/frameworkless",
