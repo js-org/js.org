@@ -2083,6 +2083,7 @@ var cnames_active = {
   "mdcdev": "galleniz.github.io/mdcdev.js",
   "mdjs": "xtnmoe.github.io/MdJs",
   "mdld": "davay42.github.io/mdld-parse",
+  "mdocui": "cname.vercel-dns.com", // noCF
   "mdsvr": "satoshiman.github.io/mdsvr",
   "mdxe": "cname.vercel-dns.com", // noCF
   "mechan": "dusterthefirst.github.io/mechan.js",
@@ -2316,6 +2317,7 @@ var cnames_active = {
   "neutralino": "neutralinojs.github.io",
   "newbyte": "newbytee.github.io/newbyte",
   "newcar": "newcar-docs.netlify.app",
+  "newt": "newtjs.github.io/Newt",
   "newton": "caracal7.github.io/newton.js",
   "nexbase-core": "petrunov.github.io/nexbase-core",
   "nexfep": "nexfteam.github.io/Nexfep",
