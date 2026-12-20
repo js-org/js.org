@@ -21,8 +21,8 @@ You must explain why your website content, not the code, is specifically relevan
 
 -->
 
-- [ ] There is reasonable content on the page (see: [No Content](https://github.com/js-org/js.org/wiki/No-Content))
-- [ ] I have read and accepted the [Terms and Conditions](http://js.org/terms.html)
-- The site content can be seen at <link>
+- [x] There is reasonable content on the page (see: [No Content](https://github.com/js-org/js.org/wiki/No-Content))
+- [x] I have read and accepted the [Terms and Conditions](http://js.org/terms.html)
+- The site content can be seen at <calcschool.js.org>
 
-> The site content is ... and is relevant to JavaScript developers specifically because ...
+> The site content is a collection of useful, easy-to-use calculators built with JavaScript. It is relevant to JavaScript developers specifically because it demonstrates how JavaScript can be used to create practical, interactive tools that work entirely in the browser. The website also uses local storage to keep user data private, and all calculators continue to work offline once the page has loaded, making them accessible even with a poor or unreliable internet connection.
