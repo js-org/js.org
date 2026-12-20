@@ -1554,6 +1554,7 @@ var cnames_active = {
   "identicraft": "itsshiroharu.github.io",
   "idettman": "idettman.github.io",
   "idmp": "ha0z1.github.io/idmp",
+  "independent-nas": "406180dbb215e012.vercel-dns-017.com", // noCF
   "ienumerable": "mbasso.github.io/ienumerable",
   "iffe": "iffe-team.github.io",
   "iflow": "unadlib.github.io/iflow",
