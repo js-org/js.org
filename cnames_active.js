@@ -2316,6 +2316,7 @@ var cnames_active = {
   "neutralino": "neutralinojs.github.io",
   "newbyte": "newbytee.github.io/newbyte",
   "newcar": "newcar-docs.netlify.app",
+  "newt": "newtjs.github.io/Newt",
   "newton": "caracal7.github.io/newton.js",
   "nexbase-core": "petrunov.github.io/nexbase-core",
   "nexfep": "nexfteam.github.io/Nexfep",
