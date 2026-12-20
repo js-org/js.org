@@ -1258,6 +1258,7 @@ var cnames_active = {
   "framelet": "potatoland4492.github.io/Framelet",
   "framework": "frameworkjavascript.github.io",
   "frameworkless": "mtimofiiv.github.io/frameworkless",
+  "frame-portal": "gaminghackintosh.github.io/frame-portal",
   "frankmosca": "alias.zeit.co", // noCF
   "freegpt": "ashishagarwal2023.github.io/freegpt.js.org",
   "freemarker": "ijse.github.io/freemarker.js", // noCF? (don´t add this in a new PR)
