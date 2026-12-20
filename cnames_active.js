@@ -891,6 +891,7 @@ var cnames_active = {
   "discordlib": "hosting.gitbook.com",
   "discords": "botstudios.github.io/discords.js.org",
   "discordx": "discordx-ts.github.io/discordx",
+  "discremy": "discremy.github.io/docs",
   "discuss": "cname.vercel-dns.com", // noCF
   "disfox": "cname.vercel-dns.com", // noCF
   "disgroupdev": "disgroup-development.github.io/disgroupdev.js",
@@ -3999,6 +4000,7 @@ var cnames_active = {
   "zombie": "assaf.github.io/zombie", // noCF? (don´t add this in a new PR)
   "zoo": "ivankra.github.io/javascript-zoo",
   "zova": "cabloy.github.io/zova",
+  "zsjs": "zhushishr.github.io/zsjs-demo",
   "zulip-sourcey-docs": "pjacksontrades.github.io/zulip-sourcey-docs",
   "zyh": "zyh-chopper.github.io/zyh",
   "zykj": "cname.vercel-dns.com", // noCF
