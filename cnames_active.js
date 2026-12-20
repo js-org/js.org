@@ -684,6 +684,7 @@ var cnames_active = {
   "corps": "copay.github.io",
   "cosmos": "cosmos-xyz.github.io/cosmos",
   "cosova": "hardo.github.io/cosova",
+  "costore": "2d247c26e3f15d83.vercel-dns-017.com", // noCF
   "costro": "costrojs.github.io",
   "cote": "dashersw.github.io/cote", // noCF? (don´t add this in a new PR)
   "cotton": "cottonjs.netlify.app",
