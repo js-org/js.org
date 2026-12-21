@@ -3529,6 +3529,7 @@ var cnames_active = {
   "toastcraft": "anantduhan.github.io/toastcraft",
   "tom": "cname.vercel-dns.com", // noCF
   "tom-select": "orchidjs.github.io/tom-select",
+  "tooldeck": "cname.vercel-dns.com", // noCF
   "tooling": "slikts.github.io/tooling",
   "toolost": "toolost-docs.netlify.app", // noCF
   "tools-kit": "blackb1rd-development.github.io/tools-kit",
