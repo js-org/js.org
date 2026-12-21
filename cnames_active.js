@@ -939,6 +939,7 @@ var cnames_active = {
   "donavon": "donavon.github.io", // noCF? (don´t add this in a new PR)
   "doom": "alauda.github.io/doom",
   "dope": "fouad.github.io/dope", // noCF? (don´t add this in a new PR)
+  "dorobird": "dorobird.github.io/game",
   "dot-microservices": "dot-microservices.github.io/dot",
   "dotlink": "aarondoran.github.io/Node-URL-shortener",
   "doz": "dozjs.github.io/website",
