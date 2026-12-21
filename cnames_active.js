@@ -2933,6 +2933,7 @@ var cnames_active = {
   "rewake": "codizelabs.github.io/agent-rewake",
   "rexs": "uellenberg.github.io/REXS",
   "reyes": "michaelbreyes.github.io/reyes",
+  "rgb": "nagynorbii.github.io/balkergb",
   "rgbstrip": "xrealneon.github.io/RGBStrip",
   "rhythm": "rhythmjs.github.io",
   "ribbons": "tsparticles.github.io/ribbons",
