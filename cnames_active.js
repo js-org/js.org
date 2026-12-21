@@ -3731,6 +3731,7 @@ var cnames_active = {
   "vectorless": "vectorless-js.pages.dev",
   "velite": "zce.github.io/velite",
   "velt": "veltjs.github.io",
+  "veilindexrng": "a7316f3d7856a167.vercel-dns-013.com",
   "vendywira": "vendywira.github.io",
   "vento": "ventojs.github.io/vento",
   "verify-bitcoin-message": "mothepro.github.io/verify-bitcoin-message",
