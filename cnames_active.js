@@ -3864,6 +3864,7 @@ var cnames_active = {
   "wechatpay": "thenorthmemory.github.io/wechatpay.js.org",
   "wechaty": "wechaty-js-org.pages.dev",
   "wedgetail": "wedgetail.netlify.app",
+  "weed": "cname.vercel-dns.com", // noCF
   "weekly": "xdimh.github.io/weekly",
   "welcome": "edapm.github.io/welcomejs",
   "welson": "gnh1201.github.io/welsonjs",
