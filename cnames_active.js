@@ -2572,6 +2572,7 @@ var cnames_active = {
   "persian-tools": "persian-tools.github.io/persian-tools",
   "personalkanban": "nishantpainter.github.io/personal-kanban",
   "perspective": "leopoldthecoder.github.io/Perspective",
+  "pew": "jvxuan.github.io/pew",
   "pguth": "pguth.github.io",
   "phaker": "phakerjs.github.io/phaker.js",
   "phantom": "eliasnau.github.io/phantomjs",
