@@ -975,9 +975,9 @@ var cnames_active = {
   "dreamland": "mercuryworkshop.github.io/dreamlandjs",
   "dreamlo": "jmheartley.github.io/dreamlo.js",
   "dressed": "cname.vercel-dns.com", // noCF
+  "dripholmes": "kagehizliol.github.io/dripholmes",
   "dreygur": "dreygur.github.io",
   "drop": "dt-is-not-available.github.io/drop",
-  "dripholmes": "kagehizliol.github.io/dripholmes",
   "dropoutlab": "dropoutlab-dev.github.io/create-dropoutlab",
   "drr": "xyligan-gp.github.io/discord-reactions-roles",
   "dry": "cname.vercel-dns.com", // noCF
