@@ -1360,7 +1360,6 @@ var cnames_active = {
   "gloria": "gloriajs.github.io",
   "glottologist": "arguiot.github.io/Glottologist",
   "glyph": "zyrouge.github.io/glyph.css",
-  "gmail-cli": "sujalgoel.github.io/gmail-cli",
   "gmxcss": "cname.vercel-dns.com", // noCF
   "gnatale": "giosooul.github.io/gnatale.github.io",
   "go": "northwoodssoftware.github.io/go.js.org",
@@ -3657,6 +3656,7 @@ var cnames_active = {
   "unreach": "cname.vercel-dns.com", // noCF
   "unreal": "sprayxe.github.io/unreal.js.org",
   "unsafe": "unsafely.github.io/unsafe.js",
+  "unsent": "sujalgoel.github.io/Unsent",
   "unuse": "un-ts.github.io/unuse",
   "up": "codefeathers.github.io/up",
   "updevs-db": "up-devs.github.io/db-docs",
