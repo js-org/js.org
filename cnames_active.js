@@ -375,6 +375,7 @@ var cnames_active = {
   "bigbrainbot": "112batman.github.io/bigbrainbot-website",
   "bigbro": "cname.vercel-dns.com", // noCF
   "biggames": "jacobhumston.github.io/biggames.js",
+  "bihardiplomahub": "pwphysicswallah670-create.github.io/bihar-diploma-hub",
   "bijou": "explosion-scratch.github.io/bijou.js",
   "bila": "xulytiengviet.github.io/bilascript",
   "bin": "sujalgoel.github.io/impostor-bin",
