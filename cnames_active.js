@@ -1150,7 +1150,6 @@ var cnames_active = {
   "eye": "arguiot.github.io/EyeJS",
   "ezoradom": "4614s.github.io/ezoradom-the-functions",
   "f1": "marinofranz.github.io/f1.ts",
-  "ferrovyn": "cname.vercel-dns.com", // noCF
   "f2f": "e-verything.github.io/F2F",
   "faah": "cname.vercel-dns.com", // noCF
   "facepalm": "santiagogil.github.io/facepalm",
@@ -1178,6 +1177,7 @@ var cnames_active = {
   "feature-u": "kevinast.github.io/feature-u",
   "feeble": "feeblejs.github.io/feeble",
   "fela": "cname.vercel-dns.com", // noCF
+  "ferrovyn": "cname.vercel-dns.com", // noCF
   "festercluck": "festercluck.github.io", // noCF? (don´t add this in a new PR)
   "fetch-json": "center-key.github.io/fetch-json",
   "fetch-the-parrot": "fetch-the-parrot.netlify.app",
