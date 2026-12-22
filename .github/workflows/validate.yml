@@ -15,23 +15,36 @@ on:
 
 permissions: {}
 
+# Cancel superseded runs on the same PR (e.g. repeated description edits).
+# Never cancel runs on master pushes.
+concurrency:
+  group: validate-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   validate-cnames:
     name: cnames_active.js
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     permissions:
       contents: read
 
     steps:
+      # Only the one file is needed, so skip checking out the rest of the repo
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 1
+          sparse-checkout: cnames_active.js
+          sparse-checkout-cone-mode: false
 
+      # TODO: consider pinning this to a commit SHA for reproducibility
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: js-org/js.org-cleanup
           path: cleanup
+          fetch-depth: 1
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
@@ -40,7 +53,7 @@ jobs:
           cache-dependency-path: cleanup/package-lock.json
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --no-audit --no-fund --prefer-offline
         working-directory: cleanup
 
       - name: Validate cnames_active.js
@@ -53,6 +66,7 @@ jobs:
 
     name: PR description
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     permissions: {}
 
