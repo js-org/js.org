@@ -1255,6 +1255,7 @@ var cnames_active = {
   "fr.single-spa": "single-spa.github.io/fr.single-spa.js.org", // noCF
   "fragment": "fragmentjs.webnova.it",
   "frame-depth": "nwong212.github.io/frame-wizard",
+  "frame-portal": "gaminghackintosh.github.io/frame-portal",
   "framelet": "potatoland4492.github.io/Framelet",
   "framework": "frameworkjavascript.github.io",
   "frameworkless": "mtimofiiv.github.io/frameworkless",
@@ -2083,6 +2084,7 @@ var cnames_active = {
   "mdcdev": "galleniz.github.io/mdcdev.js",
   "mdjs": "xtnmoe.github.io/MdJs",
   "mdld": "davay42.github.io/mdld-parse",
+  "mdocui": "cname.vercel-dns.com", // noCF
   "mdsvr": "satoshiman.github.io/mdsvr",
   "mdxe": "cname.vercel-dns.com", // noCF
   "mechan": "dusterthefirst.github.io/mechan.js",
@@ -2272,6 +2274,7 @@ var cnames_active = {
   "myurl": "marvnet.github.io/myurl",
   "mzaini30": "mzaini30.github.io",
   "mzplayer": "prince3661.github.io/Mzplayer",
+  "mzrdb": "mzrcode.github.io/mzrdb",
   "n": "cyb.github.io/n",
   "nacl-check": "magnusmarx.github.io/NaCL",
   "naizo": "nickosh.github.io/naizo",
@@ -2315,6 +2318,7 @@ var cnames_active = {
   "neutralino": "neutralinojs.github.io",
   "newbyte": "newbytee.github.io/newbyte",
   "newcar": "newcar-docs.netlify.app",
+  "newt": "newtjs.github.io/Newt",
   "newton": "caracal7.github.io/newton.js",
   "nexbase-core": "petrunov.github.io/nexbase-core",
   "nexfep": "nexfteam.github.io/Nexfep",
