@@ -11,11 +11,14 @@ permissions: {}
 
 jobs:
   comment:
-    # Only leave comments on PRs
-    if: github.event.workflow_run.event == 'pull_request'
+    # Only process PRs and ignore canceled validation runs.
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion != 'cancelled'
 
     name: PR comment
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     permissions:
       actions: read
@@ -27,163 +30,252 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            // Find associated PR for this workflow run, as workflow_run.pull_requests is empty when from a fork.
-            const pr = await github.rest.pulls.list({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              state: "open",
-              head: `${context.payload.workflow_run.head_repository.owner.login}:${context.payload.workflow_run.head_branch}`,
-              sort: "updated",
-              direction: "desc",
-              per_page: 100,
-            }).then(r => r.data[0]);
+            const { owner, repo } = context.repo;
+            const run = context.payload.workflow_run;
 
-            if (!pr) throw new Error("Could not find associated PR for workflow run");
+            // ----------------------------------------------------
+            // 0. Find the associated PR
+            // run.pull_requests is empty for forks, so fall back to a lookup by head.
+            // ----------------------------------------------------
+            let pr;
 
-            // Skip Dependabot PRs as they skip validation
+            const prRef = run.pull_requests?.[0];
+
+            if (prRef) {
+              pr = await github.rest.pulls.get({
+                owner,
+                repo,
+                pull_number: prRef.number,
+              }).then(r => r.data);
+            } else {
+              pr = await github.rest.pulls.list({
+                owner,
+                repo,
+                state: "open",
+                head: `${run.head_repository.owner.login}:${run.head_branch}`,
+                sort: "updated",
+                direction: "desc",
+                per_page: 1,
+              }).then(r => r.data[0]);
+            }
+
+            if (!pr) {
+              throw new Error("Could not find associated PR for workflow run");
+            }
+
+            // Skip Dependabot PRs.
             if (pr.user.login === "dependabot[bot]") return;
 
-            // Locate the validation checks for the workflow run
-            const workflowRun = await github.rest.actions.getWorkflowRun({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              run_id: context.payload.workflow_run.id,
-            });
+            // ----------------------------------------------------
+            // 1. Skip runs that don't belong to the PR's current head commit
+            // (pr was just fetched, so no extra API call is needed here)
+            // ----------------------------------------------------
+            if (pr.head.sha !== run.head_sha) {
+              console.log("Skipping outdated validation run");
+              return;
+            }
 
-            const checks = await github.rest.checks.listForSuite({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              check_suite_id: workflowRun.data.check_suite_id,
-            });
+            // Re-check against the live PR before making changes, as a newer
+            // commit may have been pushed while this run was in progress.
+            async function isCurrentRun() {
+              const latest = await github.rest.pulls.get({
+                owner,
+                repo,
+                pull_number: pr.number,
+              }).then(r => r.data);
+
+              return latest.head.sha === run.head_sha;
+            }
+
+            // ----------------------------------------------------
+            // 2. Independent lookups in parallel
+            // ----------------------------------------------------
+            const [checks, comments] = await Promise.all([
+              github.rest.checks.listForSuite({
+                owner,
+                repo,
+                check_suite_id: run.check_suite_id,
+              }),
+
+              github.paginate(github.rest.issues.listComments, {
+                owner,
+                repo,
+                issue_number: pr.number,
+                per_page: 100,
+              }),
+            ]);
 
             const cnamesCheck = checks.data.check_runs.find(
               check => check.name === "cnames_active.js"
             );
-            if (!cnamesCheck) throw new Error("Could not find cnames_active.js check run");
+
+            if (!cnamesCheck) {
+              throw new Error("Could not find cnames_active.js check run");
+            }
 
             const descriptionCheck = checks.data.check_runs.find(
               check => check.name === "PR description"
             );
-            if (!descriptionCheck) throw new Error("Could not find PR description check run");
 
-            const messages = [];
-
-            // ----------------------------------------------------
-            // 1. cnames_active.js validation result
-            // ----------------------------------------------------
-            if (cnamesCheck.conclusion === "failure") {
-              messages.push(
-                "**❌ `cnames_active.js` validation failed due to being incorrectly formatted.**",
-                `_[Check file annotations for failure details](${pr.html_url}/files)._`,
-                "", "---", "",
-              );
+            if (!descriptionCheck) {
+              throw new Error("Could not find PR description check run");
             }
 
             // ----------------------------------------------------
-            // 2. PR description validation result
+            // 3. Validation results
             // ----------------------------------------------------
-            if (descriptionCheck.conclusion === "failure") {
+            const cnamesPassed = cnamesCheck.conclusion === "success";
+            const descriptionPassed = descriptionCheck.conclusion === "success";
+
+            // ----------------------------------------------------
+            // 4. PR renaming
+            // ----------------------------------------------------
+            async function renameIfNeeded() {
+              if (!cnamesPassed) return;
+
+              // Verify again before modifying the PR.
+              if (!(await isCurrentRun())) {
+                console.log("Skipping rename for outdated validation run");
+                return;
+              }
+
+              const files = await github.paginate(github.rest.pulls.listFiles, {
+                owner,
+                repo,
+                pull_number: pr.number,
+                per_page: 100,
+              });
+
+              const file = files.find(f => f.filename === "cnames_active.js");
+
+              if (!file?.patch) return;
+
+              const keys = new Set();
+
+              for (const line of file.patch.split("\n")) {
+                if (!line.startsWith("+")) continue;
+
+                const match = line.match(/^\+\s*"([^"]+)"\s*:/);
+
+                if (match) keys.add(match[1]);
+              }
+
+              if (keys.size !== 1) return;
+
+              const [subdomain] = [...keys];
+              const expectedTitle = `${subdomain}.js.org`;
+
+              if (pr.title.trim() !== expectedTitle) {
+                await github.rest.pulls.update({
+                  owner,
+                  repo,
+                  pull_number: pr.number,
+                  title: expectedTitle,
+                });
+              }
+            }
+
+            // ----------------------------------------------------
+            // 5. Description annotations
+            // ----------------------------------------------------
+            async function getDescriptionAnnotations() {
+              if (descriptionCheck.conclusion !== "failure") return null;
+
               const annotations = await github.rest.checks.listAnnotations({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
+                owner,
+                repo,
                 check_run_id: descriptionCheck.id,
               });
 
-              if (!annotations.data[0]) {
-                throw new Error("Could not find annotations for PR description check run");
-              }
+              return annotations.data[0] || null;
+            }
 
+            // Renaming and annotation retrieval are independent.
+            const [, annotation] = await Promise.all([
+              renameIfNeeded(),
+              getDescriptionAnnotations(),
+            ]);
+
+            // ----------------------------------------------------
+            // 6. Build the comment
+            // ----------------------------------------------------
+            const messages = [];
+
+            // cnames_active.js validation result
+            if (!cnamesPassed) {
               messages.push(
-                "**❌ PR description validation failed due to being incorrectly formatted.**",
-                `_[Use the provided template and ensure all information is provided](https://raw.githubusercontent.com/${context.repo.owner}/${context.repo.repo}/${context.payload.repository.default_branch}/PULL_REQUEST_TEMPLATE.md)._`,
+                `**❌ \`cnames_active.js\` validation did not pass (conclusion: ${cnamesCheck.conclusion || "unknown"}).**`,
+                `_[Check file annotations for failure details](${pr.html_url}/files)._`,
                 "",
-                annotations.data[0].message.split("\n").slice(1).join("\n"),
-                "", "---", "",
+                "---",
+                ""
               );
             }
 
-            // ----------------------------------------------------
-            // 3. Final validation message
-            // ----------------------------------------------------
-            if (messages.length) {
+            // PR description validation result
+            if (!descriptionPassed) {
+              messages.push(
+                "**❌ PR description validation did not pass.**",
+                `_[Use the provided template and ensure all information is provided](https://raw.githubusercontent.com/${owner}/${repo}/${context.payload.repository.default_branch}/PULL_REQUEST_TEMPLATE.md)._`,
+                ""
+              );
+
+              if (annotation) {
+                messages.push(
+                  annotation.message.split("\n").slice(1).join("\n"),
+                  ""
+                );
+              } else {
+                messages.push(
+                  `Validation conclusion: ${descriptionCheck.conclusion || "unknown"}.`,
+                  ""
+                );
+              }
+
+              messages.push("---", "");
+            }
+
+            // Final validation message
+            if (!cnamesPassed || !descriptionPassed) {
               messages.push(
                 "**⚠️ You must resolve these issues before your JS.org subdomain request can be accepted.**",
-                "_[Edit your PR to fix the issues, do not create a new PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request#making-changes-to-files-in-your-pull-request)._",
+                "_[Edit your PR to fix the issues, do not create a new PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request#making-changes-to-files-in-your-pull-request)._"
               );
             } else {
-              messages.push("✅ All validations passed! Please wait for the JS.org maintainers to process your subdomain request.");
-            }
-
-            // ----------------------------------------------------
-            // 4. PR RENAMING (independent of description check)
-            // ----------------------------------------------------
-            if (cnamesCheck.conclusion === "success") {
-              const comparison = await github.rest.repos.compareCommits({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                base: pr.base.sha,
-                head: pr.head.sha,
-              });
-
-              const file = comparison.data.files.find(
-                f => f.filename === "cnames_active.js"
+              messages.push(
+                "✅ All validations passed! Please wait for the JS.org maintainers to process your subdomain request."
               );
-
-              if (file?.patch) {
-                const keys = new Set();
-
-                for (const line of file.patch.split("\n")) {
-                  if (!line.startsWith("+")) continue;
-
-                  const match = line.match(/^\+\s*"([^"]+)"\s*:/);
-                  if (match) keys.add(match[1]);
-                }
-
-                if (keys.size === 1) {
-                  const [subdomain] = [...keys];
-                  const expectedTitle = `${subdomain}.js.org`;
-
-                  if (pr.title.trim() !== expectedTitle) {
-                    await github.rest.pulls.update({
-                      owner: context.repo.owner,
-                      repo: context.repo.repo,
-                      pull_number: pr.number,
-                      title: expectedTitle,
-                    });
-                  }
-                }
-              }
             }
 
             // ----------------------------------------------------
-            // 5. Create or update comment
+            // 7. Create or update comment
             // ----------------------------------------------------
+            // Verify once more before posting the result.
+            if (!(await isCurrentRun())) {
+              console.log("Skipping comment for outdated validation run");
+              return;
+            }
+
             const body = `<!-- jsorg-validation -->\n\n${messages.join("\n")}`;
 
-            const existingComment = await github.rest.issues.listComments({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: pr.number,
-            }).then(r =>
-              r.data.find(c =>
-                c.user.login === "github-actions[bot]" &&
-                c.body.startsWith("<!-- jsorg-validation -->")
-              )
+            const existingComment = comments.find(c =>
+              c.user.login === "github-actions[bot]" &&
+              c.body.startsWith("<!-- jsorg-validation -->")
             );
 
             if (existingComment) {
               if (existingComment.body !== body) {
                 await github.rest.issues.updateComment({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
+                  owner,
+                  repo,
                   comment_id: existingComment.id,
                   body,
                 });
               }
             } else {
               await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
+                owner,
+                repo,
                 issue_number: pr.number,
                 body,
               });
