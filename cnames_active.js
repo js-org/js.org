@@ -3656,6 +3656,7 @@ var cnames_active = {
   "unreach": "cname.vercel-dns.com", // noCF
   "unreal": "sprayxe.github.io/unreal.js.org",
   "unsafe": "unsafely.github.io/unsafe.js",
+  "unsent": "sujalgoel.github.io/Unsent",
   "unuse": "un-ts.github.io/unuse",
   "up": "codefeathers.github.io/up",
   "updevs-db": "up-devs.github.io/db-docs",
