@@ -1080,6 +1080,7 @@ var cnames_active = {
   "energy": "energychain.github.io/energy",
   "englishell": "tzador.github.io/englishell",
   "enn": "loganpaxton.github.io/enn",
+  "eno": "eno-js.pages.dev",
   "envshh": "sanjib-sen.github.io/envshh",
   "envx": "cname.vercel-dns.com", // noCF
   "epi": "epispot.github.io/EpiJS",
