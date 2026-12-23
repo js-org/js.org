@@ -3469,6 +3469,7 @@ var cnames_active = {
   "termestry": "redyetidev.github.io/termestry",
   "termi": "wearetermi.github.io/termi",
   "terminal": "gottox.github.io/terminal.js", // noCF? (don´t add this in a new PR)
+  "terrawatch": "terrawatch-b8p.pages.dev", // noCF
   "tess": "det171.github.io/Tess.js",
   "testframe": "testingrequired.github.io/testframe",
   "testio": "yavrumian.github.io/test.io",
