@@ -1080,6 +1080,7 @@ var cnames_active = {
   "energy": "energychain.github.io/energy",
   "englishell": "tzador.github.io/englishell",
   "enn": "loganpaxton.github.io/enn",
+  "eno": "eno-js.pages.dev",
   "envshh": "sanjib-sen.github.io/envshh",
   "envx": "cname.vercel-dns.com", // noCF
   "epi": "epispot.github.io/EpiJS",
@@ -1452,6 +1453,7 @@ var cnames_active = {
   "hapi-sol": "yonjah.github.io/hapi-sol",
   "hapin": "ha-pin.github.io",
   "happy": "e24.github.io/happy", // noCF? (don´t add this in a new PR)
+  "harmonia": "harmoniajs.github.io/harmonia.js",
   "harry": "harry-yep.github.io",
   "hashchat": "hashchat-js.netlify.app",
   "hashfs": "defucc.github.io/hashfs",
@@ -2142,6 +2144,7 @@ var cnames_active = {
   "million": "cname.vercel-dns.com", // noCF
   "mimeo": "mimeojs.github.io",
   "mimic": "500tech.github.io/mimic",
+  "mimicproof": "cname.vercel-dns.com", // noCF
   "mina": "centuryuna.github.io/mina",
   "mindyourtime": "michaloslav.github.io/Mind-Your-Time",
   "mine": "minenode.github.io",
@@ -2278,6 +2281,7 @@ var cnames_active = {
   "mzplayer": "prince3661.github.io/Mzplayer",
   "mzrdb": "mzrcode.github.io/mzrdb",
   "n": "cyb.github.io/n",
+  "n8n": "n8njs.github.io",
   "nacl-check": "magnusmarx.github.io/NaCL",
   "naizo": "nickosh.github.io/naizo",
   "naja": "naja-js.github.io/naja",
@@ -3206,7 +3210,6 @@ var cnames_active = {
   "snaplabs": "cname.vercel-dns.com", // noCF
   "snekfetch": "devsnek.github.io/snekfetch",
   "snip": "ashy-sea-0a4231910.5.azurestaticapps.net", // noCF
-  "snipify": "cname.vercel-dns.com", // noCF
   "snippet": "jmas.github.io/gist",
   "snode": "snodeproject.github.io/snode.js.org",
   "snow": "cname.vercel-dns.com", // noCF
