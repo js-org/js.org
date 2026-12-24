@@ -2142,6 +2142,7 @@ var cnames_active = {
   "million": "cname.vercel-dns.com", // noCF
   "mimeo": "mimeojs.github.io",
   "mimic": "500tech.github.io/mimic",
+  "mimicproof": "cname.vercel-dns.com", // noCF
   "mina": "centuryuna.github.io/mina",
   "mindyourtime": "michaloslav.github.io/Mind-Your-Time",
   "mine": "minenode.github.io",
@@ -2278,6 +2279,7 @@ var cnames_active = {
   "mzplayer": "prince3661.github.io/Mzplayer",
   "mzrdb": "mzrcode.github.io/mzrdb",
   "n": "cyb.github.io/n",
+  "n8n": "n8njs.github.io",
   "nacl-check": "magnusmarx.github.io/NaCL",
   "naizo": "nickosh.github.io/naizo",
   "naja": "naja-js.github.io/naja",
