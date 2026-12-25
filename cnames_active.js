@@ -1082,7 +1082,6 @@ var cnames_active = {
   "enn": "loganpaxton.github.io/enn",
   "eno": "eno-js.pages.dev",
   "envshh": "sanjib-sen.github.io/envshh",
-  "envx": "cname.vercel-dns.com", // noCF
   "epi": "epispot.github.io/EpiJS",
   "epicker": "eling486.github.io/EPicker-docs",
   "eplayer": "132yse.github.io/eplayer",
