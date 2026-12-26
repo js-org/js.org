@@ -1080,8 +1080,8 @@ var cnames_active = {
   "energy": "energychain.github.io/energy",
   "englishell": "tzador.github.io/englishell",
   "enn": "loganpaxton.github.io/enn",
+  "eno": "eno-js.pages.dev",
   "envshh": "sanjib-sen.github.io/envshh",
-  "envx": "cname.vercel-dns.com", // noCF
   "epi": "epispot.github.io/EpiJS",
   "epicker": "eling486.github.io/EPicker-docs",
   "eplayer": "132yse.github.io/eplayer",
@@ -1177,6 +1177,7 @@ var cnames_active = {
   "feature-u": "kevinast.github.io/feature-u",
   "feeble": "feeblejs.github.io/feeble",
   "fela": "cname.vercel-dns.com", // noCF
+  "ferrovyn": "cname.vercel-dns.com", // noCF
   "festercluck": "festercluck.github.io", // noCF? (don´t add this in a new PR)
   "fetch-json": "center-key.github.io/fetch-json",
   "fetch-the-parrot": "fetch-the-parrot.netlify.app",
@@ -1451,6 +1452,7 @@ var cnames_active = {
   "hapi-sol": "yonjah.github.io/hapi-sol",
   "hapin": "ha-pin.github.io",
   "happy": "e24.github.io/happy", // noCF? (don´t add this in a new PR)
+  "harmonia": "harmoniajs.github.io/harmonia.js",
   "harry": "harry-yep.github.io",
   "hashchat": "hashchat-js.netlify.app",
   "hashfs": "defucc.github.io/hashfs",
@@ -2141,6 +2143,7 @@ var cnames_active = {
   "million": "cname.vercel-dns.com", // noCF
   "mimeo": "mimeojs.github.io",
   "mimic": "500tech.github.io/mimic",
+  "mimicproof": "cname.vercel-dns.com", // noCF
   "mina": "centuryuna.github.io/mina",
   "mindyourtime": "michaloslav.github.io/Mind-Your-Time",
   "mine": "minenode.github.io",
@@ -2277,6 +2280,7 @@ var cnames_active = {
   "mzplayer": "prince3661.github.io/Mzplayer",
   "mzrdb": "mzrcode.github.io/mzrdb",
   "n": "cyb.github.io/n",
+  "n8n": "n8njs.github.io",
   "nacl-check": "magnusmarx.github.io/NaCL",
   "naizo": "nickosh.github.io/naizo",
   "naja": "naja-js.github.io/naja",
@@ -2741,7 +2745,6 @@ var cnames_active = {
   "quickshadow": "cname.vercel-dns.com", // noCF
   "quillstack": "quillstack.pages.dev",
   "quincy": "quincyx.github.io",
-  "quitx": "cname.vercel-dns.com", // noCF
   "quiz-app": "odevlord.github.io/Quiz-App", // noCF? (don´t add this in a new PR)
   "quizizz": "zaida04.github.io/Quizizz.js",
   "quizmaster": "mechtester.github.io/quizmaster",
@@ -2753,6 +2756,7 @@ var cnames_active = {
   "radashi": "radashi-org.github.io",
   "radi": "radi-js.github.io/radi",
   "radial": "ckgrafico.github.io/radial.js", // noCF? (don´t add this in a new PR)
+  "radiocarbon": "arsalan-khan17.github.io/radio-carbon",
   "rafaelmangolin": "rafaelmangolin.github.io", // noCF? (don´t add this in a new PR)
   "rahul": "rahulsukla.github.io/rahul", // noCF? (don´t add this in a new PR)
   "rahulbussa": "rahulbussa.github.io",
@@ -3204,7 +3208,6 @@ var cnames_active = {
   "snaplabs": "cname.vercel-dns.com", // noCF
   "snekfetch": "devsnek.github.io/snekfetch",
   "snip": "ashy-sea-0a4231910.5.azurestaticapps.net", // noCF
-  "snipify": "cname.vercel-dns.com", // noCF
   "snippet": "jmas.github.io/gist",
   "snode": "snodeproject.github.io/snode.js.org",
   "snow": "cname.vercel-dns.com", // noCF
@@ -3556,6 +3559,7 @@ var cnames_active = {
   "trilogy": "trilogy.netlify.app", // noCF
   "trivia": "gubareve.github.io/triviabot-docs",
   "trivium-grain": "fzxx.github.io/Trivium-Grain",
+  "trkit": "akiciemir.github.io/trkit",
   "tropical": "tropicaljs.netlify.app", // noCF
   "troxel": "troxeljs.github.io",
   "troy": "troyxun.github.io",
@@ -3655,6 +3659,7 @@ var cnames_active = {
   "unreach": "cname.vercel-dns.com", // noCF
   "unreal": "sprayxe.github.io/unreal.js.org",
   "unsafe": "unsafely.github.io/unsafe.js",
+  "unsent": "sujalgoel.github.io/Unsent",
   "unuse": "un-ts.github.io/unuse",
   "up": "codefeathers.github.io/up",
   "updevs-db": "up-devs.github.io/db-docs",
