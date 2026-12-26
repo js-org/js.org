@@ -841,6 +841,7 @@ var cnames_active = {
   "dhruvdutt": "dhruvdutt.github.io",
   "diabolo": "cname.vercel-dns.com", // noCF
   "diamond": "diamondpkg.github.io/website",
+  "dianli-smart-training": "zyh6653018.github.io/dianli-smart-training",
   "dicey": "basicer.github.io/dicey",
   "did": "ceramicnetwork.github.io/js-did",
   "diddle": "jylescoad-ward.github.io/diddle.js",
