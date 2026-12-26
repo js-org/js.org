@@ -1605,6 +1605,7 @@ var cnames_active = {
   "intelligo": "intelligo.netlify.app",
   "inter": "interjs.github.io",
   "internetmarke": "schaechinger.github.io/internetmarke",
+  "internshield": "internshield-js.pages.dev",
   "interview": "fengzilong.github.io/interview-101",
   "invent": "isaiahpatton.github.io/InventJS",
   "invoicing": "vahe.github.io/InvoicingJs",
