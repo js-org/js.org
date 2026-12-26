@@ -3558,6 +3558,7 @@ var cnames_active = {
   "triangle": "aktomik.github.io/triangleOS",
   "trier": "creimers.github.io/trier",
   "trilogy": "trilogy.netlify.app", // noCF
+  "triton": "s1ck3d.github.io/Triton",
   "trivia": "gubareve.github.io/triviabot-docs",
   "trivium-grain": "fzxx.github.io/Trivium-Grain",
   "trkit": "akiciemir.github.io/trkit",
