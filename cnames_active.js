@@ -541,6 +541,7 @@ var cnames_active = {
   "ceyhun": "ceyhunmelek.github.io/ceyhun",
   "cgoatone": "cgoatone.github.io",
   "chain-able": "fluents.github.io/chain-able-site",
+  "chainkit": "cname.vercel-dns.com",
   "chainson": "abcdan.github.io/chainson",
   "chandzhang": "chandzhang.github.io",
   "charge": "charge-js.netlify.app",
