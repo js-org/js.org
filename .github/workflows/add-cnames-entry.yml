@@ -1,0 +1,51 @@
+name: add-cnames-entry
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Insert entry
+        shell: bash
+        run: |
+          set -e
+          python3 - <<'PY'
+          p = 'cnames_active.js'
+          s = open(p, encoding='utf-8').read()
+          if 'my-js-tool' in s:
+              print('already present, nothing to insert')
+              raise SystemExit(0)
+          line = '  "my-js-tool": "JoeyElren.github.io/my-js-tool",'
+          lines = s.split('\n')
+          idx = next(i for i, l in enumerate(lines) if l.strip().startswith('"my-server"'))
+          lines.insert(idx, line)
+          open(p, 'w', encoding='utf-8').write('\n'.join(lines))
+          print('inserted before line', idx + 1)
+          PY
+
+      - name: Commit and drop this workflow
+        shell: bash
+        run: |
+          git config user.name "JoeyElren"
+          git config user.email "3995882027@qq.com"
+          git rm -r --quiet .github/workflows || true
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+            exit 0
+          fi
+          git commit -m "Add my-js-tool to cnames_active.js"
+          git push origin HEAD:master
