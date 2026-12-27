@@ -1583,6 +1583,7 @@ var cnames_active = {
   "indie": "indie-org.github.io/indie",
   "inference": "cname.vercel-dns.com", // noCF
   "infinite-tree": "cheton.github.io/infinite-tree",
+  "infinitum": "infinitumcontac-ctrl.github.io/infinitum",
   "infoooze": "devxprite.github.io/infoooze",
   "ingot": "ingotjs.github.io",
   "inig": "inig.github.io",
