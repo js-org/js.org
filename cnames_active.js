@@ -2015,6 +2015,7 @@ var cnames_active = {
   "mali": "malijs.github.io",
   "mandelbrot": "munrocket.github.io/deep-mandelbrot",
   "mangascrape": "tzurs11.github.io/MangaScrape",
+  "mangashelf": "aayush-loha-ni.github.io/mangashelf",
   "manic": "manicjs.github.io",
   "mansiart": "mansiart.github.io/mansiart",
   "manual.bluelightos": "hosting.gitbook.com", // noCF
