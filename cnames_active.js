@@ -3582,6 +3582,7 @@ var cnames_active = {
   "tsemrtd": "li0ard.github.io/tsemrtd",
   "tslog": "fullstack-build.github.io/tslog",
   "tsorm": "zhangguanghuicoder.github.io/tsorm",
+  "tsrpc": "zhangguanghuicoder.github.io/tsrpc",
   "tsubasa": "tsubasa.netlify.app",
   "tsx-browser-compiler": "rexskz.github.io/tsx-browser-compiler",
   "tt": "redyetidev.github.io/terminaltools",
