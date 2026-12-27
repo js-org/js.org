@@ -1,0 +1,31 @@
+name: restore-workflows
+
+on:
+  push:
+    branches: [master]
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Restore upstream workflow files
+        shell: bash
+        run: |
+          set -e
+          git config user.name "JoeyElren"
+          git config user.email "3995882027@qq.com"
+          git remote add upstream https://github.com/js-org/js.org.git || true
+          git fetch --depth=1 upstream master
+          git checkout FETCH_HEAD -- .github/workflows/validate.yml .github/workflows/rename_comment.yml
+          git rm --quiet .github/workflows/restore-workflows.yml
+          git add -A
+          git commit -m "restore upstream workflow files"
+          git push origin HEAD:master
