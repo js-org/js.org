@@ -1507,6 +1507,7 @@ var cnames_active = {
   "holidaycss": "evgenyorekhov.github.io/holiday.css",
   "holo": "holo-js-org.github.io/www",
   "holt": "botiverse-play.github.io/holt",
+  "honney757-portfolio": "honney757-portfolio.pages.dev",
   "hooked-on-redux": "harryhope.github.io/hooked-on-redux",
   "hooks": "teneplaysofficial.github.io/hooks",
   "hookstate": "avkonst.github.io/hookstate",
