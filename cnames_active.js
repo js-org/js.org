@@ -4011,6 +4011,7 @@ var cnames_active = {
   "zodiacsigns": "dipanshkhandelwal.github.io/my-zodiac-sign",
   "zombie": "assaf.github.io/zombie", // noCF? (don´t add this in a new PR)
   "zoo": "ivankra.github.io/javascript-zoo",
+  "zorvdash": "lovesvape.github.io/zorvdash",
   "zova": "cabloy.github.io/zova",
   "zsjs": "zhushishr.github.io/zsjs-demo",
   "zulip-sourcey-docs": "pjacksontrades.github.io/zulip-sourcey-docs",
