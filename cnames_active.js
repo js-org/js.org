@@ -2992,6 +2992,7 @@ var cnames_active = {
   "rubidium": "love-kogasa.github.io/Rubidium-NodeLoader",
   "ruhuman": "ruhuman.github.io", // noCF? (don´t add this in a new PR)
   "runcode": "code-hemu.github.io/runcodejs",
+  "runtimes": "js-runtimes.github.io",
   "runtimex": "minecraftpublisher.github.io/RuntimeX",
   "runty": "nderscore.github.io/runty",
   "russell": "russellsteadman.github.io/russelljs",
