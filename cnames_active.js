@@ -3472,6 +3472,7 @@ var cnames_active = {
   "termestry": "redyetidev.github.io/termestry",
   "termi": "wearetermi.github.io/termi",
   "terminal": "gottox.github.io/terminal.js", // noCF? (don´t add this in a new PR)
+  "tesouro-espartano": "tesouro-espartano.github.io",
   "tess": "det171.github.io/Tess.js",
   "testframe": "testingrequired.github.io/testframe",
   "testio": "yavrumian.github.io/test.io",
