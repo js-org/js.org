@@ -214,8 +214,8 @@ var cnames_active = {
   "antdocs": "cname-china.vercel-dns.com", // noCF
   "antropodigital": "antropodigital.github.io/CirculodeEstudio",
   "antwar": "antwarjs.github.io/antwar",
-  "anvilstudio": "cname.vercel-dns.com", // noCF
   "anukul": "anukul.github.io",
+  "anvilstudio": "cname.vercel-dns.com", // noCF
   "aoi": "aoijs.github.io/website",
   "aom": "aom-js.github.io/docs",
   "aomex": "aomex.github.io",
