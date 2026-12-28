@@ -3842,6 +3842,7 @@ var cnames_active = {
   "wasm": "richardanaya.github.io/js-wasm",
   "watch": "ducin.github.io/watchjs.org", // noCF? (don´t add this in a new PR)
   "watchfs": "prateekkumarweb.github.io/watchfs",
+  "water-leak-calculator": "lidolove201046.github.io/water-leak-calculator",
   "waterfall": "waterblock79.github.io/waterfall",
   "watermark": "fredy.github.io/watermark",
   "watr": "dy.github.io/watr",
