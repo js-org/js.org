@@ -2407,6 +2407,7 @@ var cnames_active = {
   "npkill": "voidcosmos.github.io/npkill-web",
   "nplayer": "woopen.github.io/nplayer",
   "npm-card": "ultirequiem.github.io/create-npm-card",
+  "npm-stats": "rohan-shridhar.github.io/npm-stats"
   "npmdocs": "cname.vercel-dns.com", // noCF
   "npmer": "rumkin.github.io/npm-watch",
   "npmgraph": "npmgraph.github.io/npmgraph",
