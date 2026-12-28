@@ -2757,6 +2757,7 @@ var cnames_active = {
   "radashi": "radashi-org.github.io",
   "radi": "radi-js.github.io/radi",
   "radial": "ckgrafico.github.io/radial.js", // noCF? (don´t add this in a new PR)
+  "radiocarbon": "arsalan-khan17.github.io/radio-carbon",
   "rafaelmangolin": "rafaelmangolin.github.io", // noCF? (don´t add this in a new PR)
   "rahul": "rahulsukla.github.io/rahul", // noCF? (don´t add this in a new PR)
   "rahulbussa": "rahulbussa.github.io",
@@ -3560,6 +3561,7 @@ var cnames_active = {
   "trilogy": "trilogy.netlify.app", // noCF
   "trivia": "gubareve.github.io/triviabot-docs",
   "trivium-grain": "fzxx.github.io/Trivium-Grain",
+  "trkit": "akiciemir.github.io/trkit",
   "tropical": "tropicaljs.netlify.app", // noCF
   "troxel": "troxeljs.github.io",
   "troy": "troyxun.github.io",
@@ -3581,6 +3583,7 @@ var cnames_active = {
   "tsemrtd": "li0ard.github.io/tsemrtd",
   "tslog": "fullstack-build.github.io/tslog",
   "tsorm": "zhangguanghuicoder.github.io/tsorm",
+  "tsrpc": "zhangguanghuicoder.github.io/tsrpc",
   "tsubasa": "tsubasa.netlify.app",
   "tsx-browser-compiler": "rexskz.github.io/tsx-browser-compiler",
   "tt": "redyetidev.github.io/terminaltools",
