@@ -2401,6 +2401,7 @@ var cnames_active = {
   "notibar": "duyetdev.github.io/notibar.js",
   "notion-cms": "cname.vercel-dns.com", // noCF
   "nougat": "nougatlang.github.io",
+  "nova": "oshekharo.github.io/NovaJS",
   "novasheets": "novasheets.netlify.app",
   "now": "leodog896.github.io/jsnow",
   "noypi": "noypi.alwaysdata.net",
@@ -3802,6 +3803,7 @@ var cnames_active = {
   "vue-diagrams": "gwenaelp.github.io/vue-diagrams",
   "vue-eagleeye": "webkrafters.github.io/vue-eagleeye",
   "vue-goodshare": "koddr.github.io/vue-goodshare",
+  "vue-layerx": "xuyimingwork.github.io/vue-layerx",
   "vue-llm": "dadashi44.github.io/vue-llm",
   "vue-magnifier": "websitebeaver.github.io/vue-magnifier",
   "vue-mdc": "na-west1.surge.sh",
