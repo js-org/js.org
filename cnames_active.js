@@ -10,7 +10,7 @@
  * ***********
  *
  * KEY:         The subdomain you request (e.g.: "foo" would give the custom domain "foo.js.org").
- *
+   *
  * VALUE:       The regular domain provided by GitHub (e.g.: "foo.github.io" for a User-/Organization Page
  *              or "foo.github.io/bar" for a Project Page).
  *
@@ -266,6 +266,7 @@ var cnames_active = {
   "astro-reactive": "astro-reactive.netlify.app",
   "astrobench": "kupriyanenko.github.io/astrobench", // noCF? (don´t add this in a new PR)
   "astx-redux-util": "kevinast.github.io/astx-redux-util",
+  "astryxmusic": "cname.vercel-dns.com", // noCF
   "async-af": "asyncaf.github.io/AsyncAF",
   "async-selector-kit": "humflelump.github.io/async-selector-kit",
   "atavic": "atavic.github.io",
