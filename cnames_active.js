@@ -2237,6 +2237,7 @@ var cnames_active = {
   "mostage": "mirmousaviii.github.io/mostage",
   "mother-mask": "dan2dev.github.io/mother-mask",
   "motion-live": "cname.vercel-dns.com", // noCF
+  "mottl": "prathameshxd.github.io/Mottl",
   "mp3tag": "eidoriantan.github.io/mp3tag.js",
   "mpe": "weareroli.github.io/mpejs", // noCF? (don´t add this in a new PR)
   "mrinjamul": "mrinjamul.github.io/mrinjamul.js.org",
