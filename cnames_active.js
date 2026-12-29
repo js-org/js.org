@@ -265,8 +265,8 @@ var cnames_active = {
   "astro-pure": "cname.vercel-dns.com", // noCF
   "astro-reactive": "astro-reactive.netlify.app",
   "astrobench": "kupriyanenko.github.io/astrobench", // noCF? (don´t add this in a new PR)
-  "astx-redux-util": "kevinast.github.io/astx-redux-util",
   "astryxmusic": "cname.vercel-dns.com", // noCF
+  "astx-redux-util": "kevinast.github.io/astx-redux-util",
   "async-af": "asyncaf.github.io/AsyncAF",
   "async-selector-kit": "humflelump.github.io/async-selector-kit",
   "atavic": "atavic.github.io",
