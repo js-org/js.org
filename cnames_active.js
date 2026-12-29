@@ -3959,7 +3959,8 @@ var cnames_active = {
   "yan": "yvesyc.github.io/yan-js-org",
   "yana": "lukasbach.github.io/yana-homepage",
   "yapin": "yapin-js.github.io/yapinjs",
-  "yargs": "yargs.github.io", // noCF? (don´t add this in a new PR)
+  "yargs": "yargs.github.io",  
+    "yari": "piyushrk01.github.io/YARI",
   "yatta": "cname.vercel-dns.com", // noCF
   "yay-machine": "maurice.github.io/yay-machine",
   "ydb": "ydb-platform.github.io/ydb-js-sdk",
