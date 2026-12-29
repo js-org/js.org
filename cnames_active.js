@@ -2675,6 +2675,7 @@ var cnames_active = {
   "praveen": "praveenscience.github.io/praveen.js.org",
   "precision": "jaiko86.github.io/precisionjs-home",
   "presence": "yomorun.github.io/presence.js.org",
+  "presentation": "cname.vercel-dns.com", // noCF
   "presentationbuddy": "cname.vercel-dns.com", // noCF
   "presenter": "brianyu28.github.io/presenter-docs",
   "preset": "preset-cli.github.io/create-preset",
