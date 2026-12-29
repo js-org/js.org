@@ -3524,6 +3524,7 @@ var cnames_active = {
   "vendywira": "vendywira.github.io",
   "vento": "ventojs.github.io/vento",
   "verify-bitcoin-message": "mothepro.github.io/verify-bitcoin-message",
+  "veronica": "cname.vercel-dns.com", // noCF
   "verifyr": "arze1.github.io/verifyr-site",
   "verse": "druidic.github.io/verse",
   "vesium": "vesiumjs.github.io",
