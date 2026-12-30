@@ -3431,6 +3431,7 @@ var cnames_active = {
   "tagscript": "cname.vercel-dns.com", // noCF
   "tagster": "goschevski.github.io/tagster", // noCF? (don´t add this in a new PR)
   "taha": "orcxzjeeeee.github.io/taha",
+  "tailstream": "digiconid.github.io/tailstream",
   "tailwind-baseline": "apkoponen.github.io/tailwind-baseline-site",
   "tailwindtocss": "tailwindtocss.netlify.app",
   "taka": "cname.vercel-dns.com", // noCF
