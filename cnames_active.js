@@ -268,6 +268,7 @@ var cnames_active = {
   "astx-redux-util": "kevinast.github.io/astx-redux-util",
   "async-af": "asyncaf.github.io/AsyncAF",
   "async-selector-kit": "humflelump.github.io/async-selector-kit",
+  "at": "cname.vercel-dns.com", // noCF
   "atavic": "atavic.github.io",
   "atenas": "atenasjs.netlify.app",
   "athena": "athena-js.github.io/athena",
@@ -1062,6 +1063,7 @@ var cnames_active = {
   "ember": "ember-learn.github.io/ember-js-org",
   "ember-cli-page-object": "san650.github.io/ember-cli-page-object", // noCF? (don´t add this in a new PR)
   "ember-electron": "adopted-ember-addons.github.io/ember-electron",
+  "embra": "embrajs.github.io",
   "eme": "emejs.github.io",
   "emeraldcraftmc": "emeraldcraftmc.github.io", // noCF? (don´t add this in a new PR)
   "emoji": "egoist.github.io/emoji",
@@ -1280,6 +1282,7 @@ var cnames_active = {
   "fuck": "gerd2002.github.io/fuck.js",
   "fudgel": "fidian.github.io/fudgel",
   "fugapedia": "fugapediajs.github.io/website",
+  "full-saas": "rostiq.github.io/full-saas",
   "fullscreen": "motyar.github.io/fullscreen",
   "funblox": "mybot-rblx.github.io/FunBlox.js",
   "funbook": "egoist.github.io/funbook",
@@ -2621,6 +2624,7 @@ var cnames_active = {
   "pixiv": "pixiv.js.org.pages.dnsoe5.com", // noCF
   "pixpact": "legendsayantan.github.io/pixpact",
   "pizzle": "pizzlejs.github.io",
+  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page",
   "plain-blog": "weareoutman.github.io/plain-blog",
   "plait": "wildlyinaccurate.github.io/plait",
   "plan": "agauniyal.github.io/plan",
