@@ -3336,6 +3336,7 @@ var cnames_active = {
   "stethoscope": "stethoscope-js.github.io/stethoscope.js.org",
   "steven": "stpeng.github.io",
   "sticksy": "kovart.github.io/sticksy",
+  "stickerpop": "stickerpop.pages.dev",
   "stino": "stinobe.github.io/Stino",
   "stoatly": "stoatlyjs.github.io/website",
   "stockings": "kgroat.github.io/stockings",
