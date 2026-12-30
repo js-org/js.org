@@ -1193,6 +1193,7 @@ var cnames_active = {
   "finance": "financejs.github.io/finance.js",
   "financial": "financialjsorg.netlify.app",
   "finder": "applait.github.io/finderjs", // noCF? (don´t add this in a new PR)
+  "findtheboy": "zhangyuxuan201407-cmyk.github.io/FindTheBoy",
   "finengine": "gmrafi.github.io/FinEngine",
   "fini": "janovekj.github.io/fini",
   "fire-hydrant": "cchamberlain.github.io/fire-hydrant", // noCF? (don´t add this in a new PR)
