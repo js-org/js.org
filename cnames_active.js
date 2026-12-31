@@ -1083,6 +1083,7 @@ var cnames_active = {
   "englishell": "tzador.github.io/englishell",
   "enn": "loganpaxton.github.io/enn",
   "eno": "eno-js.pages.dev",
+  "envguard": "rohan-shridhar.github.io/envguard",
   "envshh": "sanjib-sen.github.io/envshh",
   "epi": "epispot.github.io/EpiJS",
   "epicker": "eling486.github.io/EPicker-docs",
@@ -2625,7 +2626,7 @@ var cnames_active = {
   "pixiv": "pixiv.js.org.pages.dnsoe5.com", // noCF
   "pixpact": "legendsayantan.github.io/pixpact",
   "pizzle": "pizzlejs.github.io",
-  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page",
+  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page", // noCF
   "plain-blog": "weareoutman.github.io/plain-blog",
   "plait": "wildlyinaccurate.github.io/plait",
   "plan": "agauniyal.github.io/plan",
