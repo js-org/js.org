@@ -2641,6 +2641,7 @@ var cnames_active = {
   "plotyxd": "plotyxd.github.io",
   "plumier": "plumier.github.io",
   "pnpm": "pnpm.github.io",
+  "pocket": "cname.vercel-dns.com", // noCF
   "pod": "mileallen.github.io/pod",
   "poegems": "max-arias.github.io/poeGems", // noCF? (don´t add this in a new PR)
   "pogo": "aaronduino.github.io/pogo",
