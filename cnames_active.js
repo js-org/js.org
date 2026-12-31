@@ -2479,7 +2479,7 @@ var cnames_active = {
   "open-next": "serverless-stack.github.io/open-next",
   "openauth": "openauthjs.github.io/openauth",
   "opencc": "opencc-wasm.pages.dev",
-  "openfolio": "76a470f1aff2d83f.vercel-dns-017.com", // noCF
+  "openfolio": "cname.vercel-dns.com", // noCF
   "openkey": "microlinkhq.github.io/openkey",
   "opennext": "opennextjs.github.io/docs",
   "openrecord": "philwaldmann.github.io/openrecord",
