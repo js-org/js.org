@@ -2492,6 +2492,7 @@ var cnames_active = {
   "optimizeglb": "cname.vercel-dns.com", // noCF
   "orbiton": "orbitonjs.github.io",
   "order-ai": "orderai.onrender.com", // noCF
+  "ordinate": "ordinate-playground.pages.dev",
   "orga": "orgapp.github.io/orgajs",
   "origami": "origami-cms.github.io/cms",
   "orkhon": "emircesur.github.io/orkhon",
