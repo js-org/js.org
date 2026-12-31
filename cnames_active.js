@@ -712,6 +712,7 @@ var cnames_active = {
   "create-project": "chalarangelo.github.io/create-js-project",
   "create-ts-fast": "yangshun.github.io/create-ts-fast",
   "createrest": "atomixinteractions.github.io/createrest",
+  "creatoros": "selvarathinamg.github.io/CreatorOS",
   "creaturegen": "ryancromebook.github.io/creaturegen",
   "credo": "openwallet-foundation.github.io/credo-ts-docs",
   "croot": "crootjs.github.io",
