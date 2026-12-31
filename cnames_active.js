@@ -1227,6 +1227,7 @@ var cnames_active = {
   "flowpainter": "sirajchokshi.github.io/FlowPainter",
   "fluorite": "chisel.github.io/fluorite",
   "fluxer": "cname.vercel-dns.com", // noCF
+  "fluxfx": "cname.vercel-dns.com", // noCF
   "fluxoff": "kingscott.github.io/flux-off", // noCF? (don´t add this in a new PR)
   "flvplayer": "zhw2590582.github.io/FlvPlayer",
   "flybook": "rhiokim.github.io/flybook",
@@ -2624,7 +2625,7 @@ var cnames_active = {
   "pixiv": "pixiv.js.org.pages.dnsoe5.com", // noCF
   "pixpact": "legendsayantan.github.io/pixpact",
   "pizzle": "pizzlejs.github.io",
-  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page",
+  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page", // noCF
   "plain-blog": "weareoutman.github.io/plain-blog",
   "plait": "wildlyinaccurate.github.io/plait",
   "plan": "agauniyal.github.io/plan",
