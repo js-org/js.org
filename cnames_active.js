@@ -1139,6 +1139,7 @@ var cnames_active = {
   "exome": "exome.pages.dev", // noCF
   "exp": "magicops.github.io/JQuery-expression-builder",
   "expass": "expass.github.io/expass",
+  "expo-track-player": "lakhindarpal.github.io/expo-track-player",
   "express-kun": "hanipcode.github.io/express-kun",
   "express-route-cache": "code-y02.github.io/express-route-cache",
   "expressad": "flweber.github.io/express-ad-basicauth",
