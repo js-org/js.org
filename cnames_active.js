@@ -1513,6 +1513,7 @@ var cnames_active = {
   "hooked-on-redux": "harryhope.github.io/hooked-on-redux",
   "hooks": "teneplaysofficial.github.io/hooks",
   "hookstate": "avkonst.github.io/hookstate",
+  "horrorstudios": "murpy1234.github.io",
   "hooloo": "hooloo.github.io", // noCF? (don´t add this in a new PR)
   "hoshii": "reinhello.github.io/hoshii-docs",
   "hoshimi": "cname.vercel-dns.com", // noCF
