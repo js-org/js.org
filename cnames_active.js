@@ -143,6 +143,7 @@ var cnames_active = {
   "aitt": "aittssal.github.io/aitt",
   "ajaxable": "artf.github.io/ajaxable",
   "ajinkya": "steelx.github.io/ajinkyaxjs",
+  "ajrak": "ahmedbilal5.github.io/ajrak",
   "ajv": "epoberezkin.github.io/ajv",
   "akala": "npenin.github.io/akala",
   "akar": "mahabubx7.github.io/akar",
