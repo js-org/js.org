@@ -3104,6 +3104,7 @@ var cnames_active = {
   "semantic-api": "semantic-api.github.io/docs",
   "semantic-assert": "mondaychen.github.io/semantic-assert",
   "semo": "semojs.github.io/semo",
+  "semver-why": "siweimidu.github.io/semver-why",
   "senil": "mrfarhad.github.io/senilwebsite",
   "seoul": "seouljs.github.io/seoul.js.org",
   "sequel": "sequeljs.github.io",
