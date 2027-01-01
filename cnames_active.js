@@ -1853,6 +1853,7 @@ var cnames_active = {
   "lass": "lassjs.github.io/lass",
   "latex": "michael-brade.github.io/LaTeX.js",
   "latte": "tehsenaus.github.io/latte-js",
+  "lattice": "lattice-elements.github.io/lattice",
   "laubstein": "laubstein.github.io", // noCF? (don´t add this in a new PR)
   "laue": "qingwei-li.github.io/laue",
   "lavaclient": "lavaclient.github.io",
@@ -3105,6 +3106,7 @@ var cnames_active = {
   "semantic-api": "semantic-api.github.io/docs",
   "semantic-assert": "mondaychen.github.io/semantic-assert",
   "semo": "semojs.github.io/semo",
+  "semver-why": "siweimidu.github.io/semver-why",
   "senil": "mrfarhad.github.io/senilwebsite",
   "seoul": "seouljs.github.io/seoul.js.org",
   "sequel": "sequeljs.github.io",
