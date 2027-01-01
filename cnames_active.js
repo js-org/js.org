@@ -1084,6 +1084,7 @@ var cnames_active = {
   "englishell": "tzador.github.io/englishell",
   "enn": "loganpaxton.github.io/enn",
   "eno": "eno-js.pages.dev",
+  "envguard": "rohan-shridhar.github.io/envguard",
   "envshh": "sanjib-sen.github.io/envshh",
   "epi": "epispot.github.io/EpiJS",
   "epicker": "eling486.github.io/EPicker-docs",
@@ -1227,6 +1228,7 @@ var cnames_active = {
   "flowpainter": "sirajchokshi.github.io/FlowPainter",
   "fluorite": "chisel.github.io/fluorite",
   "fluxer": "cname.vercel-dns.com", // noCF
+  "fluxfx": "cname.vercel-dns.com", // noCF
   "fluxoff": "kingscott.github.io/flux-off", // noCF? (don´t add this in a new PR)
   "flvplayer": "zhw2590582.github.io/FlvPlayer",
   "flybook": "rhiokim.github.io/flybook",
@@ -1656,6 +1658,7 @@ var cnames_active = {
   "jaipur": "jaipurjs-website-7b695.netlify.app",
   "jakarta": "jakartajs.github.io/jakartajs", // noCF? (don´t add this in a new PR)
   "james": "jamesrowen.github.io/james", // noCF? (don´t add this in a new PR)
+  "jango": "cname.vercel-dns.com", // noCF
   "jargon": "hugogiraudel.github.io/SJSJ", // noCF? (don´t add this in a new PR)
   "jaset": "maxherrmann.github.io/jaset",
   "jason": "ultirequiem.github.io/jason-formatter",
@@ -1850,6 +1853,7 @@ var cnames_active = {
   "lass": "lassjs.github.io/lass",
   "latex": "michael-brade.github.io/LaTeX.js",
   "latte": "tehsenaus.github.io/latte-js",
+  "lattice": "lattice-elements.github.io/lattice",
   "laubstein": "laubstein.github.io", // noCF? (don´t add this in a new PR)
   "laue": "qingwei-li.github.io/laue",
   "lavaclient": "lavaclient.github.io",
@@ -2491,6 +2495,7 @@ var cnames_active = {
   "optimizeglb": "cname.vercel-dns.com", // noCF
   "orbiton": "orbitonjs.github.io",
   "order-ai": "orderai.onrender.com", // noCF
+  "ordinate": "ordinate-playground.pages.dev",
   "orga": "orgapp.github.io/orgajs",
   "origami": "origami-cms.github.io/cms",
   "orkhon": "emircesur.github.io/orkhon",
@@ -2624,7 +2629,7 @@ var cnames_active = {
   "pixiv": "pixiv.js.org.pages.dnsoe5.com", // noCF
   "pixpact": "legendsayantan.github.io/pixpact",
   "pizzle": "pizzlejs.github.io",
-  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page",
+  "pkgsteward": "lienthuan04.github.io/PkgSteward-Landing-Page", // noCF
   "plain-blog": "weareoutman.github.io/plain-blog",
   "plait": "wildlyinaccurate.github.io/plait",
   "plan": "agauniyal.github.io/plan",
@@ -2639,6 +2644,7 @@ var cnames_active = {
   "plotyxd": "plotyxd.github.io",
   "plumier": "plumier.github.io",
   "pnpm": "pnpm.github.io",
+  "pocket": "cname.vercel-dns.com", // noCF
   "pod": "mileallen.github.io/pod",
   "poegems": "max-arias.github.io/poeGems", // noCF? (don´t add this in a new PR)
   "pogo": "aaronduino.github.io/pogo",
@@ -3100,6 +3106,7 @@ var cnames_active = {
   "semantic-api": "semantic-api.github.io/docs",
   "semantic-assert": "mondaychen.github.io/semantic-assert",
   "semo": "semojs.github.io/semo",
+  "semver-why": "siweimidu.github.io/semver-why",
   "senil": "mrfarhad.github.io/senilwebsite",
   "seoul": "seouljs.github.io/seoul.js.org",
   "sequel": "sequeljs.github.io",
