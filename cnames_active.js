@@ -2265,6 +2265,7 @@ var cnames_active = {
   "mujin": "mujin669.github.io",
   "multiple": "nexts.github.io/Multiple.js",
   "multiversus": "cname.vercel-dns.com", // noCF
+  "munna": "munnaguptax.github.io/munna",
   "murajaah": "mzaini30.github.io/murajaah-js",
   "murmansk": "interfluve.github.io/Murmansk",
   "music": "ronyeh.github.io/music",
