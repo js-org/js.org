@@ -3145,6 +3145,7 @@ var cnames_active = {
   "shirajuki": "shirajuki.github.io",
   "shiro": "shironekoa3.github.io/shiroim",
   "shiro-gg": "moyshik7.github.io/shiro-gg",
+  "shivshakti": "munnaguptax.github.io/Shivshakti",
   "shobhitchittora": "shobhitchittora.github.io",
   "short": "shortit.netlify.app",
   "shortio": "ichiidev.github.io/short.io-docs",
