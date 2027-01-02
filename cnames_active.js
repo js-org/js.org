@@ -2697,6 +2697,7 @@ var cnames_active = {
   "profile": "treboryx.github.io/Profile",
   "profilie": "profilie.github.io",
   "program-builder": "program-builder.netlify.app",
+  "programmer-ahmedkhalid": "ahmedkhalid-prog.github.io/programmer-ahmedkhalid",
   "progressbars": "josephabbey.github.io/progressbars",
   "promethium": "promethiumjs.github.io/docs", // noCF
   "promptshield": "promptshield-io.github.io/promptshield",
