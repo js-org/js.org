@@ -3094,6 +3094,7 @@ var cnames_active = {
   "security-list": "lissy93.github.io/personal-security-checklist",
   "sed": "42ua.github.io/sed",
   "see-more-demo": "wangdabaoqq.github.io/vuepress",
+  "seemore": "arifszn.github.io/seemore",
   "seemple": "finom.github.io/seemple.js.org",
   "seesaw": "cajogos.github.io/seesaw",
   "segno": "keimeno.github.io/segno",
